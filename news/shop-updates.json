@@ -1,5 +1,40 @@
 [
  {
+  "id": "shop-update:2026-11-29:back-everywhere:cinemot-pessoa-400d-35mm-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-11-29",
+  "firstSeenAt": "2026-11-29T09:41:18.328Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Back in stock: Cinemot Pessoa 400D, 35mm Film",
+  "summary": null,
+  "film": {
+   "key": "cinemot-pessoa-135-400",
+   "slug": "cinemot-pessoa-400d-35mm-film",
+   "display": "Cinemot Pessoa 400D, 35mm Film",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "cinemot-pessoa-135-400",
+     "slug": "cinemot-pessoa-400d-35mm-film",
+     "display": "Cinemot Pessoa 400D, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/cinemot-pessoa-400d-black-white-film-36-exposure?variant=52475592540500",
+    "price": 9.95,
+    "outDays": 4
+   }
+  ],
+  "outDays": 4
+ },
+ {
   "id": "shop-update:2026-11-28:rollup:classic-photo-supplies",
   "type": "shop-update",
   "kind": "rollup",
