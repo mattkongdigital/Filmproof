@@ -1,5 +1,19 @@
 [
  {
+  "id": "shop-news:parallax-photographic:parallaxphotographic.coop/analogue-photography-gift-guide",
+  "type": "shop-news",
+  "kind": "post",
+  "date": "2026-11-30",
+  "firstSeenAt": "2026-11-30T13:58:16.569Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Parallax Photographic"
+  },
+  "title": "Analogue Photography Gift Guide 2026",
+  "summary": null,
+  "url": "https://parallaxphotographic.coop/analogue-photography-gift-guide/"
+ },
+ {
   "id": "shop-news:analogue-wonderland:analoguewonderland.co.uk/blogs/film-photography-blog/film-photography-black-friday-deals",
   "type": "shop-news",
   "kind": "post",
