@@ -1,5 +1,163 @@
 [
  {
+  "id": "shop-update:2026-12-02:rollup:take-it-easy-lab",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-02",
+  "firstSeenAt": "2026-12-02T09:41:23.294Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Take It Easy Lab"
+  },
+  "title": "Take It Easy Lab: 11 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "ilford-hp5plus-120-400",
+     "slug": "ilford-hp5-plus-120-film",
+     "display": "Ilford HP5 Plus, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/ilford-hp5-120?variant=43834242367703",
+    "price": 7,
+    "outDays": 4
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "ilford-hp5plus-135-400",
+     "slug": "ilford-hp5-plus-35mm-film",
+     "display": "Ilford HP5 Plus, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/ilford-hp5-35mm-film?variant=37019865514147",
+    "price": 10,
+    "outDays": 2
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "ilford-xp2-120-400",
+     "slug": "ilford-xp2-120-film",
+     "display": "Ilford XP2, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/ilford-xp2-120?variant=43621802672343",
+    "price": 8,
+    "outDays": 7
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kentmere-120-400",
+     "slug": "kentmere-pan-400-120-film",
+     "display": "Kentmere Pan 400, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/kentmere-400-120?variant=47729524965591",
+    "price": 6,
+    "outDays": 4
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kentmere-135-400",
+     "slug": "kentmere-pan-400-35mm-film",
+     "display": "Kentmere Pan 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/kentmere-400-35mm-film?variant=37019867087011",
+    "price": 6,
+    "outDays": 4
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-ektacolor-135-800",
+     "slug": "kodak-eastman-ektacolor-pro-800-35mm-film",
+     "display": "Kodak EKTACOLOR PRO 800, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/ektacolor-pro-800-35mm?variant=49747541000407",
+    "price": 21,
+    "outDays": 7
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-gold-120-200",
+     "slug": "kodak-eastman-gold-200-120-film",
+     "display": "Kodak GOLD 200, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/kodak-gold-200-120?variant=42577530814679",
+    "price": 11,
+    "outDays": 1
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-portra-135-400",
+     "slug": "kodak-portra-400-35mm-film",
+     "display": "Kodak Portra 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/kodak-portra-400-35mm?variant=43418450067671",
+    "price": 21,
+    "outDays": 7
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-portra-120-800",
+     "slug": "kodak-portra-800-120-film",
+     "display": "Kodak Portra 800, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/kodak-portra-800-120?variant=47339956338903",
+    "price": 22,
+    "outDays": 1
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-portra-135-800",
+     "slug": "kodak-portra-800-35mm-film",
+     "display": "Kodak Portra 800, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/kodak-portra-35mm-800-iso?variant=41681764057251",
+    "price": 22,
+    "outDays": 7
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-ultramax-135-400",
+     "slug": "kodak-eastman-ultramax-400-35mm-film",
+     "display": "Kodak ULTRAMAX 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/kodak-ultramax-400-35mm-film?variant=37019864006819",
+    "price": 12,
+    "outDays": 3
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-11-29:back-everywhere:cinemot-pessoa-400d-35mm-film",
   "type": "shop-update",
   "kind": "back-everywhere",

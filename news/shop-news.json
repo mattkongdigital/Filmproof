@@ -1,5 +1,33 @@
 [
  {
+  "id": "shop-news:analogue-wonderland:analoguewonderland.co.uk/blogs/film-photography-blog/trichrome-photography-black-and-white-film",
+  "type": "shop-news",
+  "kind": "post",
+  "date": "2026-12-02",
+  "firstSeenAt": "2026-12-02T09:41:40.481Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Trichrome Photography: Hudson’s Full Colour Photos from Black and White Film",
+  "summary": null,
+  "url": "https://analoguewonderland.co.uk/blogs/film-photography-blog/trichrome-photography-black-and-white-film"
+ },
+ {
+  "id": "shop-news:analogue-wonderland:analoguewonderland.co.uk/blogs/film-photography-blog/stocking-fillers-for-film-photographers-under-30",
+  "type": "shop-news",
+  "kind": "post",
+  "date": "2026-12-01",
+  "firstSeenAt": "2026-12-02T09:41:40.481Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Stocking Fillers for Film Photographers: Gifts Under £30 🎁",
+  "summary": null,
+  "url": "https://analoguewonderland.co.uk/blogs/film-photography-blog/stocking-fillers-for-film-photographers-under-30"
+ },
+ {
   "id": "shop-news:parallax-photographic:parallaxphotographic.coop/analogue-photography-gift-guide",
   "type": "shop-news",
   "kind": "post",
