@@ -1,5 +1,72 @@
 [
  {
+  "id": "shop-update:2026-12-03:rollup:parallax-photographic",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-03",
+  "firstSeenAt": "2026-12-03T09:41:22.375Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Parallax Photographic"
+  },
+  "title": "Parallax Photographic: 4 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "ilford-fp4plus-120-125",
+     "slug": "ilford-fp4-plus-120-film",
+     "display": "Ilford FP4 Plus, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Parallax Photographic",
+    "offerUrl": "https://parallaxphotographic.coop/shop/ilford-fp4-plus-125-120-film/",
+    "price": 8.78,
+    "outDays": 8
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "ilford-fp4plus-135-125",
+     "slug": "ilford-fp4-plus-35mm-film",
+     "display": "Ilford FP4 Plus, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Parallax Photographic",
+    "offerUrl": "https://parallaxphotographic.coop/shop/ilford-fp4-plus-125-35mm-film/",
+    "price": 10.56,
+    "outDays": 4
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "ilford-hp5plus-120-400",
+     "slug": "ilford-hp5-plus-120-film",
+     "display": "Ilford HP5 Plus, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Parallax Photographic",
+    "offerUrl": "https://parallaxphotographic.coop/shop/ilford-hp5-plus-400-120-film/",
+    "price": 8.78,
+    "outDays": 8
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-p3200tmax-135-3200",
+     "slug": "kodak-t-max-p3200-35mm-film",
+     "display": "Kodak T-MAX P3200, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Parallax Photographic",
+    "offerUrl": "https://parallaxphotographic.coop/shop/kodak-t-max-p3200-35mm-film-36-exposures/",
+    "price": 17.95,
+    "outDays": 5
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-02:rollup:take-it-easy-lab",
   "type": "shop-update",
   "kind": "rollup",
