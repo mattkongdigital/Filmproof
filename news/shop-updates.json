@@ -1,5 +1,75 @@
 [
  {
+  "id": "shop-update:2026-12-04:back-everywhere:fomapan-400-4x5-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-04",
+  "firstSeenAt": "2026-12-04T09:40:37.769Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Parallax Photographic"
+  },
+  "title": "Back in stock: Fomapan 400, 4x5 Film",
+  "summary": null,
+  "film": {
+   "key": "foma-s4x5-sheet-400",
+   "slug": "fomapan-400-4x5-film",
+   "display": "Fomapan 400, 4x5 Film",
+   "format": "sheet"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "foma-s4x5-sheet-400",
+     "slug": "fomapan-400-4x5-film",
+     "display": "Fomapan 400, 4x5 Film",
+     "format": "sheet"
+    },
+    "retailer": "Parallax Photographic",
+    "offerUrl": "https://parallaxphotographic.coop/shop/fomapan-400-4x5-film/",
+    "price": 53.45,
+    "outDays": 8
+   }
+  ],
+  "outDays": 8
+ },
+ {
+  "id": "shop-update:2026-12-04:back-everywhere:fomapan-r-100-reversal-8mm-film-2-x-8mm",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-04",
+  "firstSeenAt": "2026-12-04T09:40:37.769Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Parallax Photographic"
+  },
+  "title": "Back in stock: Fomapan R 100 Reversal 8mm Film (2 x 8mm)",
+  "summary": null,
+  "film": {
+   "key": "foma-2gd8rx-movie-100",
+   "slug": "fomapan-r-100-reversal-8mm-film-2-x-8mm",
+   "display": "Fomapan R 100 Reversal 8mm Film (2 x 8mm)",
+   "format": "movie"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "foma-2gd8rx-movie-100",
+     "slug": "fomapan-r-100-reversal-8mm-film-2-x-8mm",
+     "display": "Fomapan R 100 Reversal 8mm Film (2 x 8mm)",
+     "format": "movie"
+    },
+    "retailer": "Parallax Photographic",
+    "offerUrl": "https://parallaxphotographic.coop/shop/fomapan-r-100-reversal-8mm-film/",
+    "price": 25.45,
+    "outDays": 9
+   }
+  ],
+  "outDays": 9
+ },
+ {
   "id": "shop-update:2026-12-03:rollup:parallax-photographic",
   "type": "shop-update",
   "kind": "rollup",
