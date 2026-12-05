@@ -1,5 +1,514 @@
 [
  {
+  "id": "shop-update:2026-12-05:back-everywhere:kentmere-pan-200-35mm-bulk-roll",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Back in stock: Kentmere Pan 200, 35mm Bulk Roll",
+  "summary": null,
+  "film": {
+   "key": "kentmere-bulk-135-200",
+   "slug": "kentmere-pan-200-35mm-bulk-roll",
+   "display": "Kentmere Pan 200, 35mm Bulk Roll",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "kentmere-bulk-135-200",
+     "slug": "kentmere-pan-200-35mm-bulk-roll",
+     "display": "Kentmere Pan 200, 35mm Bulk Roll",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/kentmere-200-35mm-bulk-roll?variant=51914027532563",
+    "price": 89.95,
+    "outDays": 10
+   }
+  ],
+  "outDays": 10
+ },
+ {
+  "id": "shop-update:2026-12-05:back-everywhere:kentmere-pan-400-35mm-30-5m-bulk-roll",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Back in stock: Kentmere Pan 400 35mm, 30.5m Bulk Roll",
+  "summary": null,
+  "film": {
+   "key": "kentmere-30mbulk-135-400",
+   "slug": "kentmere-pan-400-35mm-30-5m-bulk-roll",
+   "display": "Kentmere Pan 400 35mm, 30.5m Bulk Roll",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "kentmere-30mbulk-135-400",
+     "slug": "kentmere-pan-400-35mm-30-5m-bulk-roll",
+     "display": "Kentmere Pan 400 35mm, 30.5m Bulk Roll",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/bulk-roll-kentmere-400-film-35mm-b-w-30-5m?variant=28544146571324",
+    "price": 89.95,
+    "outDays": 10
+   }
+  ],
+  "outDays": 10
+ },
+ {
+  "id": "shop-update:2026-12-05:back-everywhere:kodak-vision3-200t-7213-super-8-movie-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Parallax Photographic"
+  },
+  "title": "Back in stock: Kodak VISION3 200T/7213, Super 8 Movie Film",
+  "summary": null,
+  "film": {
+   "key": "kodak-gs8-movie-200",
+   "slug": "kodak-vision3-200t-7213-super-8-movie-film",
+   "display": "Kodak VISION3 200T/7213, Super 8 Movie Film",
+   "format": "movie"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-gs8-movie-200",
+     "slug": "kodak-vision3-200t-7213-super-8-movie-film",
+     "display": "Kodak VISION3 200T/7213, Super 8 Movie Film",
+     "format": "movie"
+    },
+    "retailer": "Parallax Photographic",
+    "offerUrl": "https://parallaxphotographic.coop/shop/kodak-vision3-200t-7213-colour-negative-super-8-film/",
+    "price": 63.95,
+    "outDays": 10
+   }
+  ],
+  "outDays": 10
+ },
+ {
+  "id": "shop-update:2026-12-05:back-everywhere:kodak-vision3-500t-7219-super-8-movie-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Parallax Photographic"
+  },
+  "title": "Back in stock: Kodak VISION3 500T/7219, Super 8 Movie Film",
+  "summary": null,
+  "film": {
+   "key": "kodak-gs8-movie-500",
+   "slug": "kodak-vision3-500t-7219-super-8-movie-film",
+   "display": "Kodak VISION3 500T/7219, Super 8 Movie Film",
+   "format": "movie"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-gs8-movie-500",
+     "slug": "kodak-vision3-500t-7219-super-8-movie-film",
+     "display": "Kodak VISION3 500T/7219, Super 8 Movie Film",
+     "format": "movie"
+    },
+    "retailer": "Parallax Photographic",
+    "offerUrl": "https://parallaxphotographic.coop/shop/kodak-vision3-500t-7219-colour-negative-super-8-film/",
+    "price": 63.95,
+    "outDays": 10
+   }
+  ],
+  "outDays": 10
+ },
+ {
+  "id": "shop-update:2026-12-05:back-everywhere:kodak-vision3-50d-7203-super-8-movie-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Parallax Photographic"
+  },
+  "title": "Back in stock: Kodak VISION3 50D/7203, Super 8 Movie Film",
+  "summary": null,
+  "film": {
+   "key": "kodak-gs8-movie-50",
+   "slug": "kodak-vision3-50d-7203-super-8-movie-film",
+   "display": "Kodak VISION3 50D/7203, Super 8 Movie Film",
+   "format": "movie"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-gs8-movie-50",
+     "slug": "kodak-vision3-50d-7203-super-8-movie-film",
+     "display": "Kodak VISION3 50D/7203, Super 8 Movie Film",
+     "format": "movie"
+    },
+    "retailer": "Parallax Photographic",
+    "offerUrl": "https://parallaxphotographic.coop/shop/kodak-vision3-50d-7203-colour-negative-super-8-film/",
+    "price": 63.95,
+    "outDays": 10
+   }
+  ],
+  "outDays": 10
+ },
+ {
+  "id": "shop-update:2026-12-05:back-everywhere:noir-100-35mm-black-and-white-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Chemical Dependency Lab"
+  },
+  "title": "Back in stock: Noir 100, 35mm Black and White Film",
+  "summary": null,
+  "film": {
+   "key": "thisishowiroll-noir-135-100",
+   "slug": "noir-100-35mm-black-and-white-film",
+   "display": "Noir 100, 35mm Black and White Film",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "thisishowiroll-noir-135-100",
+     "slug": "noir-100-35mm-black-and-white-film",
+     "display": "Noir 100, 35mm Black and White Film",
+     "format": "135"
+    },
+    "retailer": "Chemical Dependency Lab",
+    "offerUrl": "https://chemicaldependency.co.uk/products/this-is-how-i-roll-noir-100?variant=57614343733622",
+    "price": 5,
+    "outDays": 10
+   }
+  ],
+  "outDays": 10
+ },
+ {
+  "id": "shop-update:2026-12-05:back-everywhere:noir-200-35mm-black-and-white-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Chemical Dependency Lab"
+  },
+  "title": "Back in stock: Noir 200, 35mm Black and White Film",
+  "summary": null,
+  "film": {
+   "key": "thisishowiroll-noir-135-200",
+   "slug": "noir-200-35mm-black-and-white-film",
+   "display": "Noir 200, 35mm Black and White Film",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "thisishowiroll-noir-135-200",
+     "slug": "noir-200-35mm-black-and-white-film",
+     "display": "Noir 200, 35mm Black and White Film",
+     "format": "135"
+    },
+    "retailer": "Chemical Dependency Lab",
+    "offerUrl": "https://chemicaldependency.co.uk/products/noir-200?variant=57743705833846",
+    "price": 5,
+    "outDays": 10
+   }
+  ],
+  "outDays": 10
+ },
+ {
+  "id": "shop-update:2026-12-05:back-everywhere:noir-400-35mm-black-and-white-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Chemical Dependency Lab"
+  },
+  "title": "Back in stock: Noir 400, 35mm Black and White Film",
+  "summary": null,
+  "film": {
+   "key": "thisishowiroll-noir-135-400",
+   "slug": "noir-400-35mm-black-and-white-film",
+   "display": "Noir 400, 35mm Black and White Film",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "thisishowiroll-noir-135-400",
+     "slug": "noir-400-35mm-black-and-white-film",
+     "display": "Noir 400, 35mm Black and White Film",
+     "format": "135"
+    },
+    "retailer": "Chemical Dependency Lab",
+    "offerUrl": "https://chemicaldependency.co.uk/products/this-is-how-i-roll-noir-400?variant=57614351991158",
+    "price": 5,
+    "outDays": 10
+   }
+  ],
+  "outDays": 10
+ },
+ {
+  "id": "shop-update:2026-12-05:back-everywhere:this-is-how-i-roll-250d-35mm-colour-negative-film-without-remjet-ahu",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Chemical Dependency Lab"
+  },
+  "title": "Back in stock: This Is How I Roll 250D, 35mm Colour Negative Film, Without Remjet (AHU)",
+  "summary": null,
+  "film": {
+   "key": "thisishowiroll-135-250",
+   "slug": "this-is-how-i-roll-250d-35mm-colour-negative-film-without-remjet-ahu",
+   "display": "This Is How I Roll 250D, 35mm Colour Negative Film, Without Remjet (AHU)",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "thisishowiroll-135-250",
+     "slug": "this-is-how-i-roll-250d-35mm-colour-negative-film-without-remjet-ahu",
+     "display": "This Is How I Roll 250D, 35mm Colour Negative Film, Without Remjet (AHU)",
+     "format": "135"
+    },
+    "retailer": "Chemical Dependency Lab",
+    "offerUrl": "https://chemicaldependency.co.uk/products/this-is-how-i-roll-250d?variant=57614341505398",
+    "price": 12,
+    "outDays": 10
+   }
+  ],
+  "outDays": 10
+ },
+ {
+  "id": "shop-update:2026-12-05:back-everywhere:this-is-how-i-roll-500t-35mm-colour-negative-film-without-remjet-ahu",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Chemical Dependency Lab"
+  },
+  "title": "Back in stock: This Is How I Roll 500T, 35mm Colour Negative Film, Without Remjet (AHU)",
+  "summary": null,
+  "film": {
+   "key": "thisishowiroll-135-500",
+   "slug": "this-is-how-i-roll-500t-35mm-colour-negative-film-without-remjet-ahu",
+   "display": "This Is How I Roll 500T, 35mm Colour Negative Film, Without Remjet (AHU)",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "thisishowiroll-135-500",
+     "slug": "this-is-how-i-roll-500t-35mm-colour-negative-film-without-remjet-ahu",
+     "display": "This Is How I Roll 500T, 35mm Colour Negative Film, Without Remjet (AHU)",
+     "format": "135"
+    },
+    "retailer": "Chemical Dependency Lab",
+    "offerUrl": "https://chemicaldependency.co.uk/products/this-is-how-i-roll-500t?variant=57614357987702",
+    "price": 12,
+    "outDays": 10
+   }
+  ],
+  "outDays": 10
+ },
+ {
+  "id": "shop-update:2026-12-05:back-everywhere:this-is-how-i-roll-50d-35mm-colour-negative-film-without-remjet-ahu",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Chemical Dependency Lab"
+  },
+  "title": "Back in stock: This Is How I Roll 50D, 35mm Colour Negative Film, Without Remjet (AHU)",
+  "summary": null,
+  "film": {
+   "key": "thisishowiroll-135-50",
+   "slug": "this-is-how-i-roll-50d-35mm-colour-negative-film-without-remjet-ahu",
+   "display": "This Is How I Roll 50D, 35mm Colour Negative Film, Without Remjet (AHU)",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "thisishowiroll-135-50",
+     "slug": "this-is-how-i-roll-50d-35mm-colour-negative-film-without-remjet-ahu",
+     "display": "This Is How I Roll 50D, 35mm Colour Negative Film, Without Remjet (AHU)",
+     "format": "135"
+    },
+    "retailer": "Chemical Dependency Lab",
+    "offerUrl": "https://chemicaldependency.co.uk/products/this-is-how-i-roll-50d?variant=57743706128758",
+    "price": 12,
+    "outDays": 10
+   }
+  ],
+  "outDays": 10
+ },
+ {
+  "id": "shop-update:2026-12-05:back-everywhere:this-is-how-i-roll-film-noir-400-120-medium-format-black-white-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Chemical Dependency Lab"
+  },
+  "title": "Back in stock: This Is How I Roll Film Noir 400, 120 Medium Format Black & White Film",
+  "summary": null,
+  "film": {
+   "key": "thisishowiroll-noir-120-400",
+   "slug": "this-is-how-i-roll-film-noir-400-120-medium-format-black-white-film",
+   "display": "This Is How I Roll Film Noir 400, 120 Medium Format Black & White Film",
+   "format": "120"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "thisishowiroll-noir-120-400",
+     "slug": "this-is-how-i-roll-film-noir-400-120-medium-format-black-white-film",
+     "display": "This Is How I Roll Film Noir 400, 120 Medium Format Black & White Film",
+     "format": "120"
+    },
+    "retailer": "Chemical Dependency Lab",
+    "offerUrl": "https://chemicaldependency.co.uk/products/this-is-how-i-roll-film-noir-400-120-medium-format-black-white-film?variant=57948840558966",
+    "price": 8.5,
+    "outDays": 10
+   }
+  ],
+  "outDays": 10
+ },
+ {
+  "id": "shop-update:2026-12-05:new-film:kodak-ektar-100-120-film-expired-03-24",
+  "type": "shop-update",
+  "kind": "new-film",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "New to Filmproof: Kodak Ektar 100 120 Film, - Expired 03/24",
+  "summary": null,
+  "film": {
+   "key": "kodak-0324ektar-120-100-expired",
+   "slug": "kodak-ektar-100-120-film-expired-03-24",
+   "display": "Kodak Ektar 100 120 Film, - Expired 03/24",
+   "format": "120"
+  },
+  "children": [
+   {
+    "change": "new",
+    "film": {
+     "key": "kodak-0324ektar-120-100-expired",
+     "slug": "kodak-ektar-100-120-film-expired-03-24",
+     "display": "Kodak Ektar 100 120 Film, - Expired 03/24",
+     "format": "120"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/kodak-ektar-100-120-film-single-roll-expired-03-24?variant=58792354152788",
+    "price": 5.95
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-05:rollup:chemical-dependency-lab",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Chemical Dependency Lab"
+  },
+  "title": "Chemical Dependency Lab: 1 lower price",
+  "summary": null,
+  "children": [
+   {
+    "change": "price-drop",
+    "film": {
+     "key": "kodak-ultramax-135-400",
+     "slug": "kodak-eastman-ultramax-400-35mm-film",
+     "display": "Kodak ULTRAMAX 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Chemical Dependency Lab",
+    "offerUrl": "https://chemicaldependency.co.uk/products/kodak-ultramax?variant=56419509010806",
+    "price": 12.5,
+    "was": 13.8
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-05:rollup:parallax-photographic",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-05",
+  "firstSeenAt": "2026-12-05T09:41:01.161Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Parallax Photographic"
+  },
+  "title": "Parallax Photographic: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "cinestill-bwxx-135-200",
+     "slug": "cinestill-bwxx-35mm-film",
+     "display": "CineStill BwXX, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Parallax Photographic",
+    "offerUrl": "https://parallaxphotographic.coop/shop/cinestill-bwxx-double-x-35mm-film-36-exposures/",
+    "price": 17.95,
+    "outDays": 4
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-04:back-everywhere:fomapan-400-4x5-film",
   "type": "shop-update",
   "kind": "back-everywhere",
