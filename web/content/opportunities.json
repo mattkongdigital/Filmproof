@@ -531,6 +531,45 @@
     ]
   },
   {
+    "key": "muenchner-stadtmuseum.de/en/departments/call-for-collections/artists-on-photography",
+    "official_url": "https://www.muenchner-stadtmuseum.de/en/departments/call-for-collections/artists-on-photography",
+    "title": "Artists on Photography 2027/2028",
+    "organiser": "Münchner Stadtmuseum, Photography Collection",
+    "type": "grant",
+    "deadline": null,
+    "fee": {
+      "free": null,
+      "amount": null,
+      "currency": null,
+      "note": null
+    },
+    "eligibility": "Professional artists with an archive based practice who have exhibited before, any age, any country",
+    "region": "worldwide",
+    "film": "film-friendly",
+    "rights": {
+      "summary": "The work made during the fellowship joins the museum's photography collection, and applicants agree to its use in promoting the fellowship.",
+      "flags": []
+    },
+    "summary": "A funded fellowship pairing one artist with one researcher to make new work from the Munich museum's historic photography holdings, with research visits, a book and a later exhibition. Suits artists who already work with archives and found images.",
+    "evidence": {
+      "deadline": null,
+      "fee": null,
+      "rights": "The work produced becomes part of the Münchner Stadtmuseum Photography Collection."
+    },
+    "flags": [
+      "needs-review:deadline",
+      "needs-review:fee"
+    ],
+    "publish": false,
+    "sources": [
+      {
+        "id": "fast-forward",
+        "url": "https://fastforward.photography/opportunities/open-call-artists-on-photography-2027-2028/",
+        "found": "2026-12-07"
+      }
+    ]
+  },
+  {
     "key": "onewater.blue/contest/walk-of-water-photostory-contest-out-of-sight-8c7e119f",
     "official_url": "https://onewater.blue/contest/walk-of-water-photostory-contest-out-of-sight-8c7e119f",
     "title": "Walk of Water Photostory Contest: Out of Sight",
@@ -804,6 +843,45 @@
     ]
   },
   {
+    "key": "photoworks.org.uk/opportunities/open-call-speaking-our-minds-photography-commission",
+    "official_url": "https://photoworks.org.uk/opportunities/open-call-speaking-our-minds-photography-commission/",
+    "title": "Open Call! Speaking Our Minds: Photography Commission",
+    "organiser": "Photoworks and MindOut",
+    "type": "commission",
+    "deadline": null,
+    "fee": {
+      "free": null,
+      "amount": null,
+      "currency": null,
+      "note": null
+    },
+    "eligibility": "UK based artists aged 18 or over, LGBTQ+ or with lived experience of mental health challenges, with a connection to Brighton and Hove",
+    "region": "uk",
+    "film": "film-friendly",
+    "rights": {
+      "summary": null,
+      "flags": []
+    },
+    "summary": "A paid commission to make ten portraits of the people behind MindOut, the LGBTQ+ mental health charity in Brighton, shown in the Jubilee Library window gallery next summer. Suits socially engaged photographers who work closely with communities.",
+    "evidence": {
+      "deadline": null,
+      "fee": null,
+      "rights": null
+    },
+    "flags": [
+      "needs-review:deadline",
+      "needs-review:fee"
+    ],
+    "publish": false,
+    "sources": [
+      {
+        "id": "photoworks",
+        "url": "https://photoworks.org.uk/opportunities/open-call-speaking-our-minds-photography-commission/",
+        "found": "2026-12-07"
+      }
+    ]
+  },
+  {
     "key": "photoworks.org.uk/opportunities/open-call-the-draft",
     "official_url": "https://photoworks.org.uk/opportunities/open-call-the-draft/",
     "title": "THE DRAFT — Tessa Boffin: Where We Touch the Archive",
@@ -875,6 +953,42 @@
         "id": "fast-forward",
         "url": "https://fastforward.photography/opportunities/open-call-pride-photo-2027/",
         "found": "2026-10-26"
+      }
+    ]
+  },
+  {
+    "key": "queer-festival.de/photo-contest-feel-free-to-be-seen-open-until-january-6-2027",
+    "official_url": "https://queer-festival.de/photo-contest-feel-free-to-be-seen-open-until-january-6-2027/",
+    "title": "Photo Contest: Feel free to be seen",
+    "organiser": "Queer Festival Heidelberg",
+    "type": "competition",
+    "deadline": "2027-01-06",
+    "fee": {
+      "free": true,
+      "amount": null,
+      "currency": null,
+      "note": null
+    },
+    "eligibility": "Queer photographers and artists working with photography, professional or amateur",
+    "region": null,
+    "film": "film-friendly",
+    "rights": {
+      "summary": null,
+      "flags": []
+    },
+    "summary": "A themed contest for queer photographic art. Send a solo or group project of 10 to 15 images; the chosen projects are shown around Heidelberg during the May 2027 festival and in an online exhibition.",
+    "evidence": {
+      "deadline": "Submission Deadline: January 6th 2027",
+      "fee": "Open Free",
+      "rights": null
+    },
+    "flags": [],
+    "publish": true,
+    "sources": [
+      {
+        "id": "fast-forward",
+        "url": "https://fastforward.photography/opportunities/open-call-queer-festival-heidelberg-2027/",
+        "found": "2026-12-07"
       }
     ]
   },
@@ -1111,6 +1225,42 @@
         "id": "fast-forward",
         "url": "https://fastforward.photography/opportunities/human-impact-awards-2026/",
         "found": "2026-10-26"
+      }
+    ]
+  },
+  {
+    "key": "worldpressphoto.org/contest/2027",
+    "official_url": "https://www.worldpressphoto.org/contest/2027",
+    "title": "2027 World Press Photo Contest",
+    "organiser": "World Press Photo",
+    "type": "competition",
+    "deadline": "2027-01-13",
+    "fee": {
+      "free": true,
+      "amount": null,
+      "currency": null,
+      "note": null
+    },
+    "eligibility": "Professional photojournalists and documentary photographers, with proof of professional status",
+    "region": "worldwide",
+    "film": "film-friendly",
+    "rights": {
+      "summary": "Entrants keep copyright; winners let World Press Photo use their images unpaid, without exclusivity, for the contest, exhibition, yearbook, archive and its own promotion.",
+      "flags": []
+    },
+    "summary": "The long running annual contest for photojournalism and documentary work made over the past year. Winners join a touring exhibition and yearbook, with cash awards, camera prizes and a winners programme in Amsterdam.",
+    "evidence": {
+      "deadline": "Entries close: 13 January 2027",
+      "fee": "Entering is free",
+      "rights": "Copyright holders retain copyright of their work."
+    },
+    "flags": [],
+    "publish": true,
+    "sources": [
+      {
+        "id": "fast-forward",
+        "url": "https://fastforward.photography/opportunities/2027-world-press-photo-contest/",
+        "found": "2026-12-07"
       }
     ]
   }
