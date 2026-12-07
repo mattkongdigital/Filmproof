@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "builtAt": "2026-12-07T09:40:49.244Z",
-  "previousBuiltAt": "2026-12-06T09:41:04.970Z",
+  "builtAt": "2026-12-07T12:11:15.519Z",
+  "previousBuiltAt": "2026-12-07T09:40:49.244Z",
   "retailers": {
     "Analogue Wonderland": {"firstSeen":"2026-11-25","skips":0},
     "Bass & Bligh": {"firstSeen":"2026-11-25","skips":0},
@@ -28,7 +28,7 @@
     "agfa-135-400": {"slug":"agfaphoto-color-400-35mm-film","display":"AgfaPhoto Color 400, 35mm Film","brand":"agfa","format":"135","firstSeen":"2026-11-25","lastListed":null,"outEverywhereSince":null},
     "agfa-apx-135-100": {"slug":"agfaphoto-apx-100-35mm-film","display":"AgfaPhoto APX 100, 35mm Film","brand":"agfa","format":"135","firstSeen":"2026-11-25","lastListed":null,"outEverywhereSince":null},
     "agfa-apx-135-200": {"slug":"agfaphoto-apx-200-pro-35mm-film","display":"AgfaPhoto APX 200 Pro, 35mm Film","brand":"agfa","format":"135","firstSeen":"2026-11-25","lastListed":null,"outEverywhereSince":null},
-    "agfa-apx-135-400": {"slug":"agfaphoto-apx-400-35mm-film","display":"AgfaPhoto APX 400, 35mm Film","brand":"agfa","format":"135","firstSeen":"2026-11-25","lastListed":null,"outEverywhereSince":null},
+    "agfa-apx-135-400": {"slug":"agfaphoto-apx-400-35mm-film","display":"AgfaPhoto APX 400, 35mm Film","brand":"agfa","format":"135","firstSeen":"2026-11-25","lastListed":null,"outEverywhereSince":"2026-12-07"},
     "alienfilm-aeronega-120": {"slug":"alien-film-aeronega-120-colour-negative-film","display":"Alien Film Aeronega, 120 Colour Negative Film","brand":"alienfilm","format":"120","firstSeen":"2026-11-25","lastListed":null,"outEverywhereSince":"2026-11-25"},
     "alienfilm-aeronega-135-100": {"slug":"alien-film-aeronega-100-35mm-colour-negative-film","display":"Alien Film Aeronega 100, 35mm Colour Negative Film","brand":"alienfilm","format":"135","firstSeen":"2026-11-25","lastListed":null,"outEverywhereSince":"2026-11-25"},
     "analogheld-handoldshutter-135-200": {"slug":"analogheld-old-shutter-hand-35mm-film","display":"AnalogHeld Old Shutter Hand, 35mm Film","brand":"analogheld","format":"135","firstSeen":"2026-11-25","lastListed":null,"outEverywhereSince":"2026-11-25"},
@@ -611,7 +611,7 @@
     "agfa-apx-135-100|Parallax Photographic": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":9.95,"lastPrice":9.95},
     "agfa-apx-135-200|Analogue Wonderland": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":8.95,"lastPrice":8.95},
     "agfa-apx-135-400|Analogue Wonderland": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-11-25","price":null,"lastPrice":null},
-    "agfa-apx-135-400|Parallax Photographic": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":9.95,"lastPrice":9.95},
+    "agfa-apx-135-400|Parallax Photographic": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-12-07","price":null,"lastPrice":9.95},
     "alienfilm-aeronega-120|Chemical Dependency Lab": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-11-25","price":null,"lastPrice":null},
     "alienfilm-aeronega-135-100|Chemical Dependency Lab": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-11-25","price":null,"lastPrice":null},
     "analogheld-handoldshutter-135-200|Analogue Wonderland": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-11-25","price":null,"lastPrice":null},
