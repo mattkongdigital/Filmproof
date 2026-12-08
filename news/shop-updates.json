@@ -1,5 +1,287 @@
 [
  {
+  "id": "shop-update:2026-12-08:back-everywhere:foma-fomapan-r-35mm-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-08",
+  "firstSeenAt": "2026-12-08T09:40:37.126Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Back in stock: Foma Fomapan R, 35mm Film",
+  "summary": null,
+  "film": {
+   "key": "foma-r-135-100",
+   "slug": "foma-fomapan-r-35mm-film",
+   "display": "Foma Fomapan R, 35mm Film",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "foma-r-135-100",
+     "slug": "foma-fomapan-r-35mm-film",
+     "display": "Foma Fomapan R, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/foma-fomapan-r-film-35mm-b-w-iso-100?variant=8662610673724",
+    "price": 8.5,
+    "outDays": 13
+   }
+  ],
+  "outDays": 13
+ },
+ {
+  "id": "shop-update:2026-12-08:back-everywhere:kodak-eastman-ektapan-p3200-35mm-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-08",
+  "firstSeenAt": "2026-12-08T09:40:37.126Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Back in stock: Kodak EKTAPAN P3200, 35mm Film",
+  "summary": null,
+  "film": {
+   "key": "kodak-ektapanp3200-135-3200",
+   "slug": "kodak-eastman-ektapan-p3200-35mm-film",
+   "display": "Kodak EKTAPAN P3200, 35mm Film",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-ektapanp3200-135-3200",
+     "slug": "kodak-eastman-ektapan-p3200-35mm-film",
+     "display": "Kodak EKTAPAN P3200, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/kodak-ektapan-p3200-35mm-film?variant=53980260237587",
+    "price": 15.95,
+    "outDays": 13
+   }
+  ],
+  "outDays": 13
+ },
+ {
+  "id": "shop-update:2026-12-08:rollup:analogue-wonderland",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-08",
+  "firstSeenAt": "2026-12-08T09:40:37.126Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Analogue Wonderland: 9 back in stock, 1 lower price",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "cinestill-135-50",
+     "slug": "cinestill-50d-35mm-film",
+     "display": "CineStill 50D, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/cinestill-x-pro-daylight-film-35mm-colour-iso-50?variant=7491881730108",
+    "price": 18.5,
+    "outDays": 13
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "cinestill-135-800",
+     "slug": "cinestill-800t-35mm-film",
+     "display": "CineStill 800T, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/cinestill-800t-35mm-film?variant=40915207979180",
+    "price": 19.95,
+    "outDays": 5
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "cinestill-bwxx-135-200",
+     "slug": "cinestill-bwxx-35mm-film",
+     "display": "CineStill BwXX, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/cinestill-bwxx-film-35mm-b-w-iso-250?variant=7491881467964",
+    "price": 18,
+    "outDays": 6
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "foma-120-100",
+     "slug": "fomapan-classic-100-120-film",
+     "display": "Fomapan Classic 100, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/foma-classic-film-120-b-w-iso-100?variant=7491885203516",
+    "price": 6.5,
+    "outDays": 1
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "ilford-delta-120-400",
+     "slug": "ilford-delta-400-120-film",
+     "display": "Ilford Delta 400, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/ilford-delta-film-120-b-w-iso-400?variant=7491897819196",
+    "price": 11.49,
+    "outDays": 4
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-ektacolor-120-800",
+     "slug": "kodak-eastman-ektacolor-pro-800-120-film",
+     "display": "Kodak EKTACOLOR PRO 800, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/kodak-ektacolor-pro-800-120-film?variant=53982738809107",
+    "outDays": 3
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-ektacolor-135-800",
+     "slug": "kodak-eastman-ektacolor-pro-800-35mm-film",
+     "display": "Kodak EKTACOLOR PRO 800, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/kodak-ektacolor-pro-800-35mm-film?variant=53979948843283",
+    "price": 21.95,
+    "outDays": 13
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "streetcandy-atm-135-400",
+     "slug": "street-candy-atm400-35mm-film",
+     "display": "Street Candy ATM400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/street-candy-atm400-film-35mm-b-w-iso-400?variant=29694349738044",
+    "price": 13,
+    "outDays": 13
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "streetcandy-mtn100-135-100",
+     "slug": "street-candy-mtn100-35mm-film",
+     "display": "Street Candy MTN100, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/street-candy-mtn100-35mm-film?variant=39375400304812",
+    "price": 13,
+    "outDays": 13
+   },
+   {
+    "change": "price-drop",
+    "film": {
+     "key": "kodak-trix-135-400",
+     "slug": "kodak-eastman-tri-x-400-35mm-film",
+     "display": "Kodak TRI-X 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/ekc-kodak-tri-x-400-35mm-film?variant=54597725061395",
+    "price": 7.95,
+    "was": 9.49
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-08:rollup:chemical-dependency-lab",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-08",
+  "firstSeenAt": "2026-12-08T09:40:37.126Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Chemical Dependency Lab"
+  },
+  "title": "Chemical Dependency Lab: 1 newly listed",
+  "summary": null,
+  "children": [
+   {
+    "change": "new",
+    "film": {
+     "key": "ilford-hp5plus-135-400",
+     "slug": "ilford-hp5-plus-35mm-film",
+     "display": "Ilford HP5 Plus, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Chemical Dependency Lab",
+    "offerUrl": "https://chemicaldependency.co.uk/products/ilford-hp5-plus-400-35mm-black-white-film?variant=58178107703670",
+    "price": 9.5
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-08:rollup:classic-photo-supplies",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-08",
+  "firstSeenAt": "2026-12-08T09:40:37.126Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Classic Photo Supplies: 2 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "cinemot-pessoa-135-400",
+     "slug": "cinemot-pessoa-400d-35mm-film",
+     "display": "Cinemot Pessoa 400D, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/cinemot-pessoa-400d-black-white-film-36-exposure?variant=52475592540500",
+    "price": 9.95,
+    "outDays": 1
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "ilford-fp4plus-135-125",
+     "slug": "ilford-fp4-plus-35mm-film",
+     "display": "Ilford FP4 Plus, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/ilford-fp4-plus-125-35mm-b-w-film-36-exposure?variant=47748838359380",
+    "price": 9.95,
+    "outDays": 1
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-05:back-everywhere:kentmere-pan-200-35mm-bulk-roll",
   "type": "shop-update",
   "kind": "back-everywhere",
