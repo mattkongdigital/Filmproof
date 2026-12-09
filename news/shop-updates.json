@@ -1,5 +1,100 @@
 [
  {
+  "id": "shop-update:2026-12-09:rollup:analogue-wonderland",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-09",
+  "firstSeenAt": "2026-12-09T09:40:43.494Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Analogue Wonderland: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "harman-red-135-125",
+     "slug": "harman-red-125-35mm-film",
+     "display": "Harman Red 125, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/harman-red-35mm-film?variant=50467480404243",
+    "price": 12.95,
+    "outDays": 3
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-09:rollup:take-it-easy-lab",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-09",
+  "firstSeenAt": "2026-12-09T09:40:43.494Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Take It Easy Lab"
+  },
+  "title": "Take It Easy Lab: 2 back in stock, 2 lower prices",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "candido-135-400",
+     "slug": "candido-400-35mm-film",
+     "display": "Candido 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/candido-400-35mm?variant=43680130597079",
+    "price": 13,
+    "outDays": 2
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kentmere-135-200",
+     "slug": "kentmere-pan-200-35mm-film",
+     "display": "Kentmere Pan 200, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/kentmere-200-35mm?variant=46942219174103",
+    "price": 6,
+    "outDays": 1
+   },
+   {
+    "change": "price-drop",
+    "film": {
+     "key": "kodak-gold-135-200",
+     "slug": "kodak-eastman-gold-200-35mm-film",
+     "display": "Kodak GOLD 200, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/kodak-eastman-gold-200-35mm?variant=49747077464279",
+    "price": 10,
+    "was": 11
+   },
+   {
+    "change": "price-drop",
+    "film": {
+     "key": "kodak-ultramax-135-400",
+     "slug": "kodak-eastman-ultramax-400-35mm-film",
+     "display": "Kodak ULTRAMAX 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/kodak-eastman-ultramax-400-35mm?variant=49747533693143",
+    "price": 11,
+    "was": 12
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-08:back-everywhere:foma-fomapan-r-35mm-film",
   "type": "shop-update",
   "kind": "back-everywhere",
