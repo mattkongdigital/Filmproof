@@ -1,5 +1,32 @@
 [
  {
+  "id": "shop-update:2026-12-10:rollup:classic-photo-supplies",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-10",
+  "firstSeenAt": "2026-12-10T09:40:38.002Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Classic Photo Supplies: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-portra-120-800",
+     "slug": "kodak-portra-800-120-film",
+     "display": "Kodak Portra 800, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/kodak-portra-pro-800-120-film-5-pack?variant=47748818698580",
+    "outDays": 8
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-09:rollup:analogue-wonderland",
   "type": "shop-update",
   "kind": "rollup",
