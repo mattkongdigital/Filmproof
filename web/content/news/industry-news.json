@@ -49,7 +49,7 @@
         ]
       }
     ],
-    "publish": false
+    "publish": true
   },
   {
     "id": "industry-news:2026-w48",
@@ -77,6 +77,6 @@
         ]
       }
     ],
-    "publish": false
+    "publish": true
   }
 ]
