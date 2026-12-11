@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "builtAt": "2026-12-11T09:40:57.620Z",
-  "previousBuiltAt": "2026-12-10T09:40:38.002Z",
+  "builtAt": "2026-12-11T11:33:41.070Z",
+  "previousBuiltAt": "2026-12-11T09:40:57.620Z",
   "retailers": {
     "Analogue Wonderland": {"firstSeen":"2026-11-25","skips":0},
     "Bass & Bligh": {"firstSeen":"2026-11-25","skips":0},
@@ -1332,7 +1332,7 @@
     "kodak-portra-135-400|Bass & Bligh": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-12-06","price":null,"lastPrice":20},
     "kodak-portra-135-400|Cameras By Max": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":19.95,"lastPrice":19.95},
     "kodak-portra-135-400|Classic Photo Supplies": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":null,"lastPrice":16.95},
-    "kodak-portra-135-400|Gulabi": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":20,"lastPrice":20},
+    "kodak-portra-135-400|Gulabi": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-12-11","price":null,"lastPrice":20},
     "kodak-portra-135-400|PJL Photography": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":null,"lastPrice":null},
     "kodak-portra-135-400|Parallax Photographic": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":19.85,"lastPrice":19.85},
     "kodak-portra-135-400|Take It Easy Lab": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-12-02","price":21,"lastPrice":21},
