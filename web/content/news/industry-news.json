@@ -1,5 +1,57 @@
 [
   {
+    "id": "industry-news:2026-w49",
+    "type": "industry-news",
+    "kind": "roundup",
+    "date": "2026-12-04",
+    "firstSeenAt": "2026-12-04T08:25:29.595Z",
+    "source": {
+      "kind": "publication",
+      "name": "Filmproof"
+    },
+    "title": "The week in film photography",
+    "summary": "A week led by a new British large format camera, with a record price for a Leica prototype and a kit for loading 127 film by hand.",
+    "children": [
+      {
+        "headline": "Film Photography Project sells 127 spools and backing paper for loading your own rolls",
+        "summary": "New spools and backing paper let 127 cameras be loaded by hand, with its Wolfman 100 black and white bulk film sold separately. Episode 393 of the project podcast covers the kit; prices are not given there.",
+        "category": "film-stocks",
+        "published": "2026-11-20",
+        "links": [
+          {
+            "name": "Film Photography Project",
+            "url": "https://filmphotographyproject.com/film-photography-podcast-393-127-film-format/"
+          }
+        ]
+      },
+      {
+        "headline": "Intrepid launches the 4x5 Pro, an aluminium large format field camera made in Brighton",
+        "summary": "The Brighton maker swaps wood for machined aluminium in its new flagship. It weighs 1.6kg, takes lenses from 65mm to 340mm and a Graflok back for roll and instant film, and is on order at £1,195 without a lens, shipping in about eight weeks.",
+        "category": "cameras",
+        "published": "2026-12-02",
+        "links": [
+          {
+            "name": "Digital Camera World",
+            "url": "https://www.digitalcameraworld.com/cameras/film-cameras/film-photography-is-alive-and-well-and-this-stunning-new-4x5-camera-proves-it"
+          }
+        ]
+      },
+      {
+        "headline": "Leica Box half frame prototype fetches €540,000 at the Leitz auction",
+        "summary": "The only working example of this 1950s prototype, one of two ever made, sold with fees at the Leitz Photographica Auction in Wetzlar on 28 November. A Leica R6 that Sebastião Salgado used in Kuwait in 1991 went for €28,800.",
+        "category": "community",
+        "published": "2026-12-01",
+        "links": [
+          {
+            "name": "Digital Camera World",
+            "url": "https://www.digitalcameraworld.com/cameras/rangefinder-cameras/this-tiny-leica-film-camera-just-sold-for-over-usd500-000-and-it-never-even-made-it-into-production"
+          }
+        ]
+      }
+    ],
+    "publish": true
+  },
+  {
     "id": "industry-news:2026-w48",
     "type": "industry-news",
     "kind": "roundup",
@@ -25,6 +77,6 @@
         ]
       }
     ],
-    "publish": false
+    "publish": true
   }
 ]
