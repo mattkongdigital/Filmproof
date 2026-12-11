@@ -1,5 +1,241 @@
 [
  {
+  "id": "shop-update:2026-12-11:back-everywhere:rera-pan-100f-127-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-11",
+  "firstSeenAt": "2026-12-11T09:40:57.620Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Back in stock: Rera Pan 100F, 127 Film",
+  "summary": null,
+  "film": {
+   "key": "rera-100f-127-100",
+   "slug": "rera-pan-100f-127-film",
+   "display": "Rera Pan 100F, 127 Film",
+   "format": "127"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "rera-100f-127-100",
+     "slug": "rera-pan-100f-127-film",
+     "display": "Rera Pan 100F, 127 Film",
+     "format": "127"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/rera-pan-100f-127-film?variant=51422065230099",
+    "price": 14.95,
+    "outDays": 16
+   }
+  ],
+  "outDays": 16
+ },
+ {
+  "id": "shop-update:2026-12-11:back-everywhere:rera-pan-400-127-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-11",
+  "firstSeenAt": "2026-12-11T09:40:57.620Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Back in stock: Rera Pan 400, 127 Film",
+  "summary": null,
+  "film": {
+   "key": "rera-127-400",
+   "slug": "rera-pan-400-127-film",
+   "display": "Rera Pan 400, 127 Film",
+   "format": "127"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "rera-127-400",
+     "slug": "rera-pan-400-127-film",
+     "display": "Rera Pan 400, 127 Film",
+     "format": "127"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/rera-pan-film-127-b-w-iso-400?variant=9612226691132",
+    "price": 13.95,
+    "outDays": 16
+   }
+  ],
+  "outDays": 16
+ },
+ {
+  "id": "shop-update:2026-12-11:back-everywhere:rollei-infrared-400-35mm-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-11",
+  "firstSeenAt": "2026-12-11T09:40:57.620Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Back in stock: Rollei Infrared 400, 35mm Film",
+  "summary": null,
+  "film": {
+   "key": "rollei-infrared-135-400",
+   "slug": "rollei-infrared-400-35mm-film",
+   "display": "Rollei Infrared 400, 35mm Film",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "rollei-infrared-135-400",
+     "slug": "rollei-infrared-400-35mm-film",
+     "display": "Rollei Infrared 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/rollei-infrared-film-35mm-infrared-iso-400?variant=7491904110652",
+    "price": 11.95,
+    "outDays": 16
+   }
+  ],
+  "outDays": 16
+ },
+ {
+  "id": "shop-update:2026-12-11:back-everywhere:rollei-retro-400s-35mm-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-11",
+  "firstSeenAt": "2026-12-11T09:40:57.620Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Back in stock: Rollei Retro 400S, 35mm Film",
+  "summary": null,
+  "film": {
+   "key": "rollei-retro-135-400",
+   "slug": "rollei-retro-400s-35mm-film",
+   "display": "Rollei Retro 400S, 35mm Film",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "rollei-retro-135-400",
+     "slug": "rollei-retro-400s-35mm-film",
+     "display": "Rollei Retro 400S, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/rollei-retro-400s-film-35mm-b-w-iso-400?variant=7491903356988",
+    "price": 8.95,
+    "outDays": 16
+   }
+  ],
+  "outDays": 16
+ },
+ {
+  "id": "shop-update:2026-12-11:rollup:analogue-wonderland",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-11",
+  "firstSeenAt": "2026-12-11T09:40:57.620Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Analogue Wonderland: 2 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "rollei-infrared-120-400",
+     "slug": "rollei-infrared-400-120-film",
+     "display": "Rollei Infrared 400, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/rollei-infrared-film-120-infrared-iso-400?variant=7491904471100",
+    "price": 11.49,
+    "outDays": 16
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "rollei-retro-135-80",
+     "slug": "rollei-retro-80s-35mm-film",
+     "display": "Rollei Retro 80S, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/rollei-retro-80s-film-35mm-b-w-iso-80?variant=7491903225916",
+    "price": 8.95,
+    "outDays": 16
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-11:rollup:classic-photo-supplies",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-11",
+  "firstSeenAt": "2026-12-11T09:40:57.620Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Classic Photo Supplies: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "lomography-greylady-135-400",
+     "slug": "lomography-lady-grey-400-35mm-film",
+     "display": "Lomography Lady Grey 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/lomography-lady-grey-b-w-35mm-400-iso-film-three-pack?variant=55581105127764",
+    "outDays": 16
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-11:rollup:jfr-film",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-11",
+  "firstSeenAt": "2026-12-11T09:40:57.620Z",
+  "source": {
+   "kind": "retailer",
+   "name": "JFR Film"
+  },
+  "title": "JFR Film: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "ilford-hp5plus-120-400",
+     "slug": "ilford-hp5-plus-120-film",
+     "display": "Ilford HP5 Plus, 120 Film",
+     "format": "120"
+    },
+    "retailer": "JFR Film",
+    "offerUrl": "https://jfrfilm.co.uk/products/ilford-hp5-35mm-film?variant=41817876856868",
+    "price": 9.99,
+    "outDays": 16
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-10:rollup:classic-photo-supplies",
   "type": "shop-update",
   "kind": "rollup",
