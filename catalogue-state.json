@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "builtAt": "2026-12-11T11:33:41.070Z",
-  "previousBuiltAt": "2026-12-11T09:40:57.620Z",
+  "builtAt": "2026-12-12T09:40:54.075Z",
+  "previousBuiltAt": "2026-12-11T11:33:41.070Z",
   "retailers": {
     "Analogue Wonderland": {"firstSeen":"2026-11-25","skips":0},
     "Bass & Bligh": {"firstSeen":"2026-11-25","skips":0},
@@ -1163,7 +1163,7 @@
     "kentmere-135-400|Gulabi": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":6,"lastPrice":6},
     "kentmere-135-400|JFR Film": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":5.99,"lastPrice":5.99},
     "kentmere-135-400|PJL Photography": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":7,"lastPrice":7},
-    "kentmere-135-400|Parallax Photographic": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":6.85,"lastPrice":6.85},
+    "kentmere-135-400|Parallax Photographic": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-12-12","price":null,"lastPrice":6.85},
     "kentmere-135-400|Take It Easy Lab": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-12-11","price":null,"lastPrice":6},
     "kentmere-30mbulk-135-100|Analogue Wonderland": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":89.95,"lastPrice":89.95},
     "kentmere-30mbulk-135-400|Analogue Wonderland": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-12-07","price":null,"lastPrice":89.95},
@@ -1257,7 +1257,7 @@
     "kodak-g16-movie-50|Parallax Photographic": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-11-25","price":null,"lastPrice":null},
     "kodak-g16trix-movie-200|Analogue Wonderland": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":80,"lastPrice":80},
     "kodak-gold-120-200-expired|Cameras By Max": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-11-25","price":null,"lastPrice":null},
-    "kodak-gold-120-200|Analogue Wonderland": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":null,"lastPrice":12},
+    "kodak-gold-120-200|Analogue Wonderland": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":12,"lastPrice":12},
     "kodak-gold-120-200|Bass & Bligh": {"firstSeen":"2026-11-25","listed":true,"inStock":true,"stockSince":"2026-11-25","price":null,"lastPrice":null},
     "kodak-gold-120-200|Chemical Dependency Lab": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-11-25","price":null,"lastPrice":null},
     "kodak-gold-120-200|Classic Photo Supplies": {"firstSeen":"2026-11-25","listed":true,"inStock":false,"stockSince":"2026-12-10","price":null,"lastPrice":7.99},
