@@ -1,5 +1,33 @@
 [
  {
+  "id": "shop-update:2026-12-13:rollup:classic-photo-supplies",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-13",
+  "firstSeenAt": "2026-12-13T09:40:39.498Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Classic Photo Supplies: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-gold-120-200",
+     "slug": "kodak-eastman-gold-200-120-film",
+     "display": "Kodak GOLD 200, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/kodak-gold-200-120-film-5-pack?variant=57380865016148",
+    "price": 7.99,
+    "outDays": 3
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-11:back-everywhere:rera-pan-100f-127-film",
   "type": "shop-update",
   "kind": "back-everywhere",
