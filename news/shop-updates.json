@@ -1,5 +1,40 @@
 [
  {
+  "id": "shop-update:2026-12-14:back-everywhere:rollei-rpx-100-120-film",
+  "type": "shop-update",
+  "kind": "back-everywhere",
+  "date": "2026-12-14",
+  "firstSeenAt": "2026-12-14T09:40:32.237Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Back in stock: Rollei RPX 100, 120 Film",
+  "summary": null,
+  "film": {
+   "key": "rollei-rpx-120-100",
+   "slug": "rollei-rpx-100-120-film",
+   "display": "Rollei RPX 100, 120 Film",
+   "format": "120"
+  },
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "rollei-rpx-120-100",
+     "slug": "rollei-rpx-100-120-film",
+     "display": "Rollei RPX 100, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/rollei-rpx-100-120-b-w-film?variant=52264899412308",
+    "price": 6.95,
+    "outDays": 9
+   }
+  ],
+  "outDays": 9
+ },
+ {
   "id": "shop-update:2026-12-13:rollup:classic-photo-supplies",
   "type": "shop-update",
   "kind": "rollup",
