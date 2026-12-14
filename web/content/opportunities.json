@@ -74,6 +74,44 @@
     ]
   },
   {
+    "key": "analogforevermagazine.com/calls-for-entry/spectrum-winter-2026",
+    "official_url": "https://www.analogforevermagazine.com/calls-for-entry/spectrum-winter-2026",
+    "title": "Online Group Exhibition: Spectrum, Winter 2027",
+    "organiser": "Analog Forever Magazine",
+    "type": "open-call",
+    "deadline": "2027-02-01",
+    "fee": {
+      "free": null,
+      "amount": null,
+      "currency": null,
+      "note": null
+    },
+    "eligibility": "Photographers working on film",
+    "region": null,
+    "film": "film-specific",
+    "rights": {
+      "summary": null,
+      "flags": []
+    },
+    "summary": "An online group show of analogue work about colour and how it shapes an image, chosen by photobook editor Alyssa Ortega Coppelman. Black and white shooters who used colour deliberately are invited too.",
+    "evidence": {
+      "deadline": "Deadline for Submissions: February 1st, 2027",
+      "fee": null,
+      "rights": null
+    },
+    "flags": [
+      "needs-review:fee"
+    ],
+    "publish": false,
+    "sources": [
+      {
+        "id": "analog-forever",
+        "url": "https://www.analogforevermagazine.com/calls-for-entry/spectrum-winter-2026",
+        "found": "2026-12-14"
+      }
+    ]
+  },
+  {
     "key": "autograph.org.uk/blog/news/call-for-photographs-our-bodies-that-are-unruly",
     "official_url": "https://autograph.org.uk/blog/news/call-for-photographs-our-bodies-that-are-unruly/",
     "title": "Call for Photographs: Our Bodies that are Unruly",
@@ -488,6 +526,44 @@
         "id": "fast-forward",
         "url": "https://fastforward.photography/opportunities/call-for-entries-kraszna-krausz-book-awards-2027/",
         "found": "2026-11-25"
+      }
+    ]
+  },
+  {
+    "key": "lensculture.com/photo-competitions/art-photography-awards",
+    "official_url": "https://www.lensculture.com/photo-competitions/art-photography-awards",
+    "title": "LensCulture Art Photography Awards 2027",
+    "organiser": "LensCulture",
+    "type": "competition",
+    "deadline": "2026-12-16",
+    "fee": {
+      "free": false,
+      "amount": 35,
+      "currency": "USD",
+      "note": "first single image free; $35 for five or more single images, $45 for a series"
+    },
+    "eligibility": "Photographers and artists anywhere",
+    "region": "worldwide",
+    "film": "film-friendly",
+    "rights": {
+      "summary": "Entrants keep copyright; winning work may be shown in LensCulture's exhibitions and screenings with a credit.",
+      "flags": []
+    },
+    "summary": "An international award for photography as art, open to conceptual, experimental, cameraless and analogue work. Winners are exhibited in London during Photo London and featured on LensCulture.",
+    "evidence": {
+      "deadline": "Deadline: Wednesday, December 16, 2026",
+      "fee": "Submit for $35",
+      "rights": "Each photographer retains copyright of his or her images"
+    },
+    "flags": [
+      "fee"
+    ],
+    "publish": false,
+    "sources": [
+      {
+        "id": "fast-forward",
+        "url": "https://fastforward.photography/opportunities/lensculture-art-photography-awards-2027/",
+        "found": "2026-12-14"
       }
     ]
   },
@@ -1225,6 +1301,46 @@
         "id": "fast-forward",
         "url": "https://fastforward.photography/opportunities/human-impact-awards-2026/",
         "found": "2026-10-26"
+      }
+    ]
+  },
+  {
+    "key": "worldphoto.org/sony-world-photography-awards",
+    "official_url": "https://www.worldphoto.org/sony-world-photography-awards",
+    "title": "Sony World Photography Awards 2027",
+    "organiser": "World Photography Organisation, with Sony",
+    "type": "competition",
+    "deadline": "2027-01-12",
+    "fee": {
+      "free": true,
+      "amount": null,
+      "currency": null,
+      "note": null
+    },
+    "eligibility": "Anyone, with a separate Youth competition for photographers aged 19 and under",
+    "region": "worldwide",
+    "film": "film-friendly",
+    "rights": {
+      "summary": "Every entry, not only winners, gives the organiser a non-exclusive licence for three years, in all media, to use it in promoting its site, with a credit.",
+      "flags": [
+        "all-entrants"
+      ]
+    },
+    "summary": "One of the largest global photo awards, with a Series contest for projects of five to ten images and a Single Image contest across many categories. Winners show at Somerset House in London before the exhibition tours.",
+    "evidence": {
+      "deadline": "12 January 2027 16:00 GMT",
+      "fee": "free to enter",
+      "rights": "You hereby grant the World Photography Organisation a non-exclusive, irrevocable licence in each Entry throughout the world for three years in all media"
+    },
+    "flags": [
+      "rights:all-entrants"
+    ],
+    "publish": false,
+    "sources": [
+      {
+        "id": "fast-forward",
+        "url": "https://fastforward.photography/opportunities/sony-world-photography-awards-3/",
+        "found": "2026-12-14"
       }
     ]
   },
