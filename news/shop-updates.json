@@ -1,5 +1,106 @@
 [
  {
+  "id": "shop-update:2026-12-15:new-film:rera-rg-200-127-film",
+  "type": "shop-update",
+  "kind": "new-film",
+  "date": "2026-12-15",
+  "firstSeenAt": "2026-12-15T09:40:25.643Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "New to Filmproof: Rera RG 200, 127 Film",
+  "summary": null,
+  "film": {
+   "key": "rera-rg-127-200",
+   "slug": "rera-rg-200-127-film",
+   "display": "Rera RG 200, 127 Film",
+   "format": "127"
+  },
+  "children": [
+   {
+    "change": "new",
+    "film": {
+     "key": "rera-rg-127-200",
+     "slug": "rera-rg-200-127-film",
+     "display": "Rera RG 200, 127 Film",
+     "format": "127"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/rera-rg-200-127-film?variant=50878121378067",
+    "price": 31.95
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-15:rollup:classic-photo-supplies",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-15",
+  "firstSeenAt": "2026-12-15T09:40:25.643Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Classic Photo Supplies: 2 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "cinestill-120-800",
+     "slug": "cinestill-800t-120-film",
+     "display": "CineStill 800T, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/cinestill-film-800t-tungsten?variant=51515947286868",
+    "price": 17.95,
+    "outDays": 1
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "fujifilm-instaxmini-instant-800",
+     "slug": "fujifilm-instax-mini-film",
+     "display": "Fujifilm Instax Mini Film",
+     "format": "instant"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/fujifilm-instax-mini-film-20-sheet-pack?variant=51373135003988",
+    "outDays": 1
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-15:rollup:parallax-photographic",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-15",
+  "firstSeenAt": "2026-12-15T09:40:25.643Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Parallax Photographic"
+  },
+  "title": "Parallax Photographic: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "ilford-30mbulkhp5plus-135-400",
+     "slug": "ilford-hp5-plus-400-35mm-30-5m-bulk-roll",
+     "display": "Ilford HP5 Plus 400 35mm, 30.5m Bulk Roll",
+     "format": "135"
+    },
+    "retailer": "Parallax Photographic",
+    "offerUrl": "https://parallaxphotographic.coop/shop/ilford-hp5-plus-400-35mm-film-bulk-roll/",
+    "price": 145.54,
+    "outDays": 20
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-14:back-everywhere:rollei-rpx-100-120-film",
   "type": "shop-update",
   "kind": "back-everywhere",

@@ -1,5 +1,19 @@
 [
  {
+  "id": "shop-news:analogue-wonderland:analoguewonderland.co.uk/blogs/film-photography-blog/exposure-triangle",
+  "type": "shop-news",
+  "kind": "post",
+  "date": "2026-12-14",
+  "firstSeenAt": "2026-12-15T09:40:40.878Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "The Exposure Triangle, Explained for Film Photography",
+  "summary": null,
+  "url": "https://analoguewonderland.co.uk/blogs/film-photography-blog/exposure-triangle"
+ },
+ {
   "id": "shop-news:take-it-easy-lab:takeiteasylab.com/blogs/blog/a-film-photographers-holiday-gift-guide",
   "type": "shop-news",
   "kind": "post",
