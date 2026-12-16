@@ -1,5 +1,115 @@
 [
  {
+  "id": "shop-update:2026-12-16:rollup:analogue-wonderland",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-16",
+  "firstSeenAt": "2026-12-16T09:40:37.498Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Analogue Wonderland: 2 lower prices",
+  "summary": null,
+  "children": [
+   {
+    "change": "price-drop",
+    "film": {
+     "key": "lomography-greylady-120-400",
+     "slug": "lomography-lady-grey-400-120-film",
+     "display": "Lomography Lady Grey 400, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/lomography-lady-grey-film-120-b-w-iso-400-3-pack?variant=32032612548668",
+    "price": 8.49,
+    "was": 9
+   },
+   {
+    "change": "price-drop",
+    "film": {
+     "key": "streetcandy-mtn100-135-100",
+     "slug": "street-candy-mtn100-35mm-film",
+     "display": "Street Candy MTN100, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/street-candy-mtn100-35mm-film?variant=39375400304812",
+    "price": 11.95,
+    "was": 13
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-16:rollup:classic-photo-supplies",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-16",
+  "firstSeenAt": "2026-12-16T09:40:37.498Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Classic Photo Supplies: 2 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "lucky-135-400",
+     "slug": "lucky-colour-c400-35mm-film",
+     "display": "Lucky Colour C400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/lucky-c400-colour-film-35mm-36-exposure?variant=56865560789332",
+    "price": 10.95,
+    "outDays": 1
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "mrnegative-butdifferentmrsamesame-135-400",
+     "slug": "same-same-but-different-mr-negative-400-iso-35mm-colour-film",
+     "display": "Same Same But Different Mr Negative 400 ISO 35mm Colour Film",
+     "format": "135"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/same-same-but-different-mr-negative-400-iso-35mm-colour-film-36-exposure?variant=56319834063188",
+    "price": 16.99,
+    "outDays": 1
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-16:rollup:gulabi",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-16",
+  "firstSeenAt": "2026-12-16T09:40:37.498Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Gulabi"
+  },
+  "title": "Gulabi: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "ilford-hp5plus-135-400",
+     "slug": "ilford-hp5-plus-35mm-film",
+     "display": "Ilford HP5 Plus, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Gulabi",
+    "offerUrl": "https://store.gulabi.co.uk/products/ilford-hp5?variant=39507552764069",
+    "price": 8,
+    "outDays": 3
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-15:new-film:rera-rg-200-127-film",
   "type": "shop-update",
   "kind": "new-film",
