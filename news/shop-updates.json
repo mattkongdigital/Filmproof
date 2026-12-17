@@ -1,5 +1,100 @@
 [
  {
+  "id": "shop-update:2026-12-17:rollup:classic-photo-supplies",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-17",
+  "firstSeenAt": "2026-12-17T09:40:43.340Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Classic Photo Supplies: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "lomography-classicolor-135-200",
+     "slug": "lomography-lomochrome-classicolor-35mm-film",
+     "display": "Lomography LomoChrome Classicolor, 35mm film",
+     "format": "135"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/lomochrome-classicolor-200-35mm-film?variant=55554163507540",
+    "price": 8.95,
+    "outDays": 1
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-17:rollup:gulabi",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-17",
+  "firstSeenAt": "2026-12-17T09:40:43.340Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Gulabi"
+  },
+  "title": "Gulabi: 2 newly listed",
+  "summary": null,
+  "children": [
+   {
+    "change": "new",
+    "film": {
+     "key": "kodak-ektacolor-120-160",
+     "slug": "kodak-eastman-ektacolor-pro-160-120-film",
+     "display": "Kodak EKTACOLOR PRO 160, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Gulabi",
+    "offerUrl": "https://store.gulabi.co.uk/products/kodak-ektacolor-pro-160?variant=57759523340661",
+    "price": 14
+   },
+   {
+    "change": "new",
+    "film": {
+     "key": "kodak-ektacolor-120-400",
+     "slug": "kodak-eastman-ektacolor-pro-400-120-film",
+     "display": "Kodak EKTACOLOR PRO 400, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Gulabi",
+    "offerUrl": "https://store.gulabi.co.uk/products/kodak-ektacolor-pro-400?variant=57759573770613",
+    "price": 17
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-17:rollup:take-it-easy-lab",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-17",
+  "firstSeenAt": "2026-12-17T09:40:43.340Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Take It Easy Lab"
+  },
+  "title": "Take It Easy Lab: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "candido-135-800",
+     "slug": "candido-800-35mm-film",
+     "display": "Candido 800, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Take It Easy Lab",
+    "offerUrl": "https://takeiteasylab.com/products/candido-200-35mm?variant=45795669704919",
+    "price": 13,
+    "outDays": 2
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-16:rollup:analogue-wonderland",
   "type": "shop-update",
   "kind": "rollup",
