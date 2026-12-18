@@ -1,5 +1,73 @@
 [
  {
+  "id": "shop-update:2026-12-18:rollup:analogue-wonderland",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-18",
+  "firstSeenAt": "2026-12-18T08:39:01.916Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Analogue Wonderland: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "candido-135-800",
+     "slug": "candido-800-35mm-film",
+     "display": "Candido 800, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/candido-800-35mm-film?variant=44904782463251",
+    "price": 16.49,
+    "outDays": 11
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-18:rollup:classic-photo-supplies",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-18",
+  "firstSeenAt": "2026-12-18T08:39:01.916Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Classic Photo Supplies: 1 newly listed, 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "new",
+    "film": {
+     "key": "polaroid-600monochrome-instant-640",
+     "slug": "polaroid-600-film-b-w",
+     "display": "Polaroid 600 Film, B&W",
+     "format": "instant"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/polaroid-600-b-w-film-8-shot-pack?variant=58566744473940",
+    "price": 14.95
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "agfa-135-400",
+     "slug": "agfaphoto-color-400-35mm-film",
+     "display": "AgfaPhoto Color 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/agfaphoto-color-400-film-24-exposure?variant=53317983830356",
+    "price": 8.95,
+    "outDays": 1
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-17:rollup:classic-photo-supplies",
   "type": "shop-update",
   "kind": "rollup",
