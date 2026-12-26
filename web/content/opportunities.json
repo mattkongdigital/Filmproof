@@ -1,5 +1,41 @@
 [
   {
+    "key": "2026.phototriennale.de/en/news/opencall2027",
+    "official_url": "https://2026.phototriennale.de/en/news/opencall2027/",
+    "title": "FUTURES Talents 2027 Open Call",
+    "organiser": "Triennial of Photography Hamburg and the House of Photography, Deichtorhallen Hamburg",
+    "type": "open-call",
+    "deadline": "2027-01-15",
+    "fee": {
+      "free": true,
+      "amount": null,
+      "currency": null,
+      "note": null
+    },
+    "eligibility": "Early and mid career lens based artists living in Germany or closely connected to it",
+    "region": "elsewhere",
+    "film": "film-friendly",
+    "rights": {
+      "summary": null,
+      "flags": []
+    },
+    "summary": "Hamburg picks five photographers to join the FUTURES European platform for a year, with mentoring, a small honorarium, network meetings and the chance to apply for its touring show.",
+    "evidence": {
+      "deadline": "Application deadline: January 15, 2027",
+      "fee": "Participation in the Open Call is free of charge.",
+      "rights": null
+    },
+    "flags": [],
+    "publish": true,
+    "sources": [
+      {
+        "id": "fast-forward",
+        "url": "https://fastforward.photography/opportunities/open-call-futures-2027-at-triennial-of-photography-hamburg/",
+        "found": "2026-12-26"
+      }
+    ]
+  },
+  {
     "key": "actonyourfuture.org/prix-2027.html",
     "official_url": "https://www.actonyourfuture.org/prix-2027.html",
     "title": "7th AOYF Human Rights Photography Prize: Post-Truth, Reality in Question",
@@ -224,6 +260,44 @@
     ]
   },
   {
+    "key": "darkpeakphoto.co.uk/opencall2027",
+    "official_url": "https://www.darkpeakphoto.co.uk/opencall2027",
+    "title": "Dark Peak Photo Lite 2027 Open Call: Connections",
+    "organiser": "Dark Peak Photo",
+    "type": "open-call",
+    "deadline": "2027-01-21",
+    "fee": {
+      "free": false,
+      "amount": 20,
+      "currency": "GBP",
+      "note": "free to submit; £20 participation fee only if selected, covering the print and hanging"
+    },
+    "eligibility": "Any photographer, amateur or professional; film welcome if digitised",
+    "region": null,
+    "film": "film-friendly",
+    "rights": {
+      "summary": "Entrants keep copyright; the festival may use selected images in its marketing for two years.",
+      "flags": []
+    },
+    "summary": "A themed open call for a small festival weekend in Glossop on the edge of the Peak District. Up to 120 photographers each get one work printed and shown around the town.",
+    "evidence": {
+      "deadline": "21st January 2027: deadline for submissions",
+      "fee": "£20 (selected photographers and photographic artists only)",
+      "rights": "You keep the copyright to your image."
+    },
+    "flags": [
+      "fee"
+    ],
+    "publish": false,
+    "sources": [
+      {
+        "id": "fast-forward",
+        "url": "https://fastforward.photography/opportunities/open-call-dark-peak-photo-lite-2027/",
+        "found": "2026-12-26"
+      }
+    ]
+  },
+  {
     "key": "dayinyourlife.co.uk/competition",
     "official_url": "https://www.dayinyourlife.co.uk/competition",
     "title": "A Day in Your Life 2026",
@@ -417,6 +491,44 @@
     ]
   },
   {
+    "key": "fotofestiwal.com/2026/en/fotofestiwal-grant-2027",
+    "official_url": "https://fotofestiwal.com/2026/en/fotofestiwal-grant-2027/",
+    "title": "Fotofestiwal Grant 2027",
+    "organiser": "Fotofestiwal Łódź, with Kamienica Hilarego Majewskiego",
+    "type": "grant",
+    "deadline": "2027-01-15",
+    "fee": {
+      "free": null,
+      "amount": null,
+      "currency": null,
+      "note": null
+    },
+    "eligibility": "Artists from or living in Poland with at least one solo show or photobook",
+    "region": "elsewhere",
+    "film": "film-friendly",
+    "rights": {
+      "summary": null,
+      "flags": []
+    },
+    "summary": "Funding to finish one new, unshown photography project, which then premieres at the 2027 festival in Łódź with curatorial support and travel covered.",
+    "evidence": {
+      "deadline": "15 January 2027 (11:59 p.m.) : Application deadline.",
+      "fee": null,
+      "rights": null
+    },
+    "flags": [
+      "needs-review:fee"
+    ],
+    "publish": false,
+    "sources": [
+      {
+        "id": "fast-forward",
+        "url": "https://fastforward.photography/opportunities/fotofestival-grant-2027/",
+        "found": "2026-12-26"
+      }
+    ]
+  },
+  {
     "key": "grainphotographyhub.co.uk/portfolio-type/national-open-call-young-photographers",
     "official_url": "https://grainphotographyhub.co.uk/portfolio-type/national-open-call-young-photographers/",
     "title": "GRAIN Projects National Open Call: Young Photographers",
@@ -451,6 +563,42 @@
         "id": "fast-forward",
         "url": "https://fastforward.photography/opportunities/grain-projects-national-open-call-young-photographers/",
         "found": "2026-11-25"
+      }
+    ]
+  },
+  {
+    "key": "hkphotobookfest.org?p=2790",
+    "official_url": "https://hkphotobookfest.org/?p=2790",
+    "title": "Photozine and Photobook Dummy Award 2027",
+    "organiser": "Hong Kong Photobook Festival",
+    "type": "competition",
+    "deadline": "2027-01-31",
+    "fee": {
+      "free": true,
+      "amount": null,
+      "currency": null,
+      "note": null
+    },
+    "eligibility": "Anyone, with a Student category for the zine award; dummies made since 2024, zines since 2026",
+    "region": "worldwide",
+    "film": "film-friendly",
+    "rights": {
+      "summary": null,
+      "flags": []
+    },
+    "summary": "Two awards for unpublished or self published work: one for photobook dummies and one for photozines on the theme Hong Kong. Finalists are shown at the 2027 festival and winners get money towards printing or festival travel. Entries go by post.",
+    "evidence": {
+      "deadline": "31 st January 2027 18:00 (Hong Kong Time)",
+      "fee": "The application fee is waived this year.",
+      "rights": null
+    },
+    "flags": [],
+    "publish": true,
+    "sources": [
+      {
+        "id": "fast-forward",
+        "url": "https://fastforward.photography/opportunities/the-4th-hong-kong-photobook-festival-photozine-photobook-dummy-award-2027/",
+        "found": "2026-12-26"
       }
     ]
   },
@@ -564,6 +712,42 @@
         "id": "fast-forward",
         "url": "https://fastforward.photography/opportunities/lensculture-art-photography-awards-2027/",
         "found": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "key": "linnamuuseum.ee/en/fotomuuseum-en/colour-is-matter-international-open-call-for-artists",
+    "official_url": "https://linnamuuseum.ee/en/fotomuuseum-en/colour-is-matter-international-open-call-for-artists/",
+    "title": "Colour Is Matter: International Open Call for Artists",
+    "organiser": "Museum of Photography, Tallinn, and the Estonian Union of Photography Artists (FOKU)",
+    "type": "open-call",
+    "deadline": "2027-01-10",
+    "fee": {
+      "free": true,
+      "amount": null,
+      "currency": null,
+      "note": null
+    },
+    "eligibility": "Professional artists anywhere",
+    "region": "worldwide",
+    "film": "film-friendly",
+    "rights": {
+      "summary": null,
+      "flags": []
+    },
+    "summary": "A summer 2027 group show across three Tallinn venues on how colour shifts and fades as light, chemistry and time act on a photograph. Eight artists are chosen, each paid a fee, and historic and experimental processes are welcome.",
+    "evidence": {
+      "deadline": "Applications are open from 9 December 2026 to 10 January 2027.",
+      "fee": "There is no application fee.",
+      "rights": null
+    },
+    "flags": [],
+    "publish": true,
+    "sources": [
+      {
+        "id": "fast-forward",
+        "url": "https://fastforward.photography/opportunities/international-open-call-for-artists-colour-is-matter/",
+        "found": "2026-12-26"
       }
     ]
   },
@@ -954,6 +1138,11 @@
         "id": "photoworks",
         "url": "https://photoworks.org.uk/opportunities/open-call-speaking-our-minds-photography-commission/",
         "found": "2026-12-07"
+      },
+      {
+        "id": "fast-forward",
+        "url": "https://fastforward.photography/opportunities/open-call-speaking-our-minds-photography-commission/",
+        "found": "2026-12-26"
       }
     ]
   },
@@ -1262,6 +1451,45 @@
         "id": "fast-forward",
         "url": "https://fastforward.photography/opportunities/textile-exchange-photography-competition-2026/",
         "found": "2026-10-26"
+      }
+    ]
+  },
+  {
+    "key": "ugc.production.linktr.ee/c4f91d34-fba2-496d-aabf-b42a628d5662_Harmattan-Togo-Photo-Festival-2027-Open-Call-EN.pdf",
+    "official_url": "https://ugc.production.linktr.ee/c4f91d34-fba2-496d-aabf-b42a628d5662_Harmattan-Togo-Photo-Festival-2027-Open-Call-EN.pdf",
+    "title": "Harmattan Togo Photo Festival 2027 Open Call",
+    "organiser": "Harmattan Togo Photo Festival",
+    "type": "open-call",
+    "deadline": null,
+    "fee": {
+      "free": null,
+      "amount": null,
+      "currency": null,
+      "note": null
+    },
+    "eligibility": "Photographers anywhere",
+    "region": "worldwide",
+    "film": "film-friendly",
+    "rights": {
+      "summary": null,
+      "flags": []
+    },
+    "summary": "A young festival in Lomé seeks projects for its second edition, looking at how images and buildings hold traces of the past and suggest futures, with a focus on African histories. Shows run for about three weeks around the turn of 2028.",
+    "evidence": {
+      "deadline": null,
+      "fee": null,
+      "rights": null
+    },
+    "flags": [
+      "needs-review:deadline",
+      "needs-review:fee"
+    ],
+    "publish": false,
+    "sources": [
+      {
+        "id": "fast-forward",
+        "url": "https://fastforward.photography/opportunities/open-call-harmattan-togo-photo-festival-2027/",
+        "found": "2026-12-26"
       }
     ]
   },
