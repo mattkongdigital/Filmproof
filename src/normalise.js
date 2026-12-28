@@ -257,6 +257,8 @@ export function parseFilmTitle(raw, typeHint = '', extraIso = null, tags = '') {
     // Shops gloss Eastman's Ektacolor Pro with the Portra it replaces —
     // "Ektacolor Pro 800 (Portra 800)" — which is a note, not a second name.
     .replace(/\b(ektacolou?r\b[^(]*)\(\s*portra[^)]*\)/g, '$1')
+    // Bass & Bligh spells it "Ektacolour Pro", which forked a page of its own.
+    .replace(/\bektacolour\b/g, 'ektacolor')
     // "400T-Max" puts the speed first and glues it on, which no \b can split.
     .replace(/\b(\d{3,4})\s*t[\s-]?max\b/g, 'tmax $1')
     .replace(/\bt[\s-]?max\b/g, 'tmax')
