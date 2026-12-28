@@ -98,8 +98,8 @@ export function productsToOffers(products, { retailer, baseUrl }) {
     for (const v of p.variants || []) {
       const { label, packSize } = variantInfo(p, v);
       const vt = label ? ' ' + label : '';
-      // Matched on matchTitle(): the vendor only when the title names no
-      // brand of its own (src/normalise.js).
+      // Matched on matchTitle(): vendor, then title, unless the vendor names
+      // a different maker from the title's (src/normalise.js).
       const named = `${matchTitle(vendor, p.title)}${vt}`.trim();
       const title = count && !COUNTED.test(named) ? `${named} ${count}` : named;
 
