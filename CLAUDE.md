@@ -147,6 +147,16 @@ and take its slug. Fix the first in `src/normalise.js`; the second is
 `LEGACY_FILM_SLUGS` (below). Also check that no existing shop's offer lost its
 page.
 
+A product is matched on the shop's vendor field followed by its title
+(`matchTitle()` in `src/normalise.js`), because the vendor supplies a brand
+the title leaves out (CineStill's "800T 35mm") and keeps the title's leading
+words in the line. A vendor that names a different maker from the title's is
+the shop's mistake, and the title is then matched alone: Bass & Bligh's
+"Fujifilm" on Kodak Pro Image 100 forked it into a Fujifilm film and stopped
+every refresh for ten days in December 2026. The listing name shown on the
+offer row follows the same rule; the Kodak box detection reads the vendor
+from the offer's own `vendor` field.
+
 A new shop's first build seeds its rows in the news snapshot silently, so its
 range does not post as "newly listed". From its second build on, its changes
 are news like any other shop's (see "News"). If it has a blog, add its feed to

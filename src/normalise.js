@@ -157,6 +157,29 @@ function instantPacks(text) {
 // "4x5" are one size. null when the text names none we know. Exported for
 // build-catalogue.js, which splits a product sold in several sizes.
 const SHEET_SIZES = new Set(['4x5', '5x7', '8x10', '11x14', '9x12', '13x18', '2.25x3.25', '3.25x4.25', '6.5x9']);
+// The title a product is matched on: the shop's vendor field, then its
+// product title. Brands are tried in BRAND_PATTERNS order and everything up to
+// the brand is dropped, so the vendor in front is what keeps a title's leading
+// words ("Limited Edition", "Same Same But Different Mr Negative") in the
+// line. But a vendor naming a DIFFERENT maker from the title's is a shop's
+// mistake, not a brand: Bass & Bligh's "Fujifilm" on Kodak Pro Image 100
+// (December 2026) keyed it as a Fujifilm film, forked it from the Kodak page
+// and stopped the build on a shared slug. Only then is the title matched alone.
+export function brandOf(text) {
+  const t = String(text || '').toLowerCase();
+  for (const [re, slug] of BRAND_PATTERNS) if (re.test(t)) return slug;
+  return null;
+}
+
+export function matchTitle(vendor, title) {
+  const v = String(vendor || '').trim();
+  const t = String(title || '').trim();
+  if (!v || t.toLowerCase().startsWith(v.toLowerCase())) return t;
+  const vb = brandOf(v), tb = brandOf(t);
+  if (vb && tb && vb !== tb) return t;
+  return `${v} ${t}`;
+}
+
 export function sheetSize(text) {
   for (const m of String(text).toLowerCase().matchAll(/(\d{1,2}(?:\.\d{1,2})?)\s*x\s*(\d{1,2}(?:\.\d{1,2})?)(?![\d.])/g)) {
     const [a, b] = [m[1], m[2]].sort((x, y) => Number(x) - Number(y));
@@ -234,6 +257,8 @@ export function parseFilmTitle(raw, typeHint = '', extraIso = null, tags = '') {
     // Shops gloss Eastman's Ektacolor Pro with the Portra it replaces —
     // "Ektacolor Pro 800 (Portra 800)" — which is a note, not a second name.
     .replace(/\b(ektacolou?r\b[^(]*)\(\s*portra[^)]*\)/g, '$1')
+    // Bass & Bligh spells it "Ektacolour Pro", which forked a page of its own.
+    .replace(/\bektacolour\b/g, 'ektacolor')
     // "400T-Max" puts the speed first and glues it on, which no \b can split.
     .replace(/\b(\d{3,4})\s*t[\s-]?max\b/g, 'tmax $1')
     .replace(/\bt[\s-]?max\b/g, 'tmax')
