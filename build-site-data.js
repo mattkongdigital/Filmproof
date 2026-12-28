@@ -90,7 +90,8 @@ async function resolveOffers(src) {
 // names neither leaves `box` unset: plain "Kodak Gold 200" could be either.
 function kodakBox(r) {
   if (r.parsed.brand !== 'kodak') return {};
-  const t = r.offer.title || '';
+  // The vendor counts: matching may leave it out of the title (matchTitle).
+  const t = `${r.offer.vendor || ''} ${r.offer.title || ''}`;
   if (/\beastman\b|\bekc\b/i.test(t)) return { box: 'eastman' };
   if (/\balaris\b|\bkodak\s+professional\b/i.test(t)) return { box: 'alaris' };
   return {};

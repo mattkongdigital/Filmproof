@@ -21,7 +21,7 @@
 // then printed as pounds (£16 for JFR's £9.99 Gold 200). Shops without
 // Markets ignore the parameter. It must be country, not currency=GBP: the
 // latter also shifts Analogue Wonderland's prices, which are already sterling.
-import { sheetSize } from '../normalise.js';
+import { sheetSize, matchTitle } from '../normalise.js';
 
 export async function fetchAllProducts(baseUrl, opts = {}) {
   const { fetchImpl = fetch, limit = 250, maxPages = 40, delayMs = 500, retries = [2000, 8000, 30000] } = opts;
@@ -98,13 +98,18 @@ export function productsToOffers(products, { retailer, baseUrl }) {
     for (const v of p.variants || []) {
       const { label, packSize } = variantInfo(p, v);
       const vt = label ? ' ' + label : '';
-      const named = `${namePrefix}${p.title}${vt}`.trim();
+      // Matched on matchTitle(): the vendor only when the title names no
+      // brand of its own (src/normalise.js).
+      const named = `${matchTitle(vendor, p.title)}${vt}`.trim();
       const title = count && !COUNTED.test(named) ? `${named} ${count}` : named;
 
       offers.push({
         retailer,
         retailerSku: v.sku || `${p.id}-${v.id}`,
         title,
+        // Kept for what reads the vendor apart from matching: the Kodak box
+        // ("Eastman Kodak (EKC)", "Kodak Alaris") in build-site-data.js.
+        vendor,
         // The shop's own product name, without the variant: the film page
         // shows it on a shop's extra listings, so "Kodak Eastman GOLD 200"
         // and "Kodak Gold 200" from one shop can be told apart. A shop that
