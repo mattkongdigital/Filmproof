@@ -1,5 +1,374 @@
 [
  {
+  "id": "shop-update:2026-12-28:new-film:candido-200-studio-colour-film",
+  "type": "shop-update",
+  "kind": "new-film",
+  "date": "2026-12-28",
+  "firstSeenAt": "2026-12-28T17:58:03.776Z",
+  "source": {
+   "kind": "retailer",
+   "name": "PJL Photography"
+  },
+  "title": "New to Filmproof: Candido 200 Studio colour film",
+  "summary": null,
+  "film": {
+   "key": "candido-studio-135-200",
+   "slug": "candido-200-studio-colour-film",
+   "display": "Candido 200 Studio colour film",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "new",
+    "film": {
+     "key": "candido-studio-135-200",
+     "slug": "candido-200-studio-colour-film",
+     "display": "Candido 200 Studio colour film",
+     "format": "135"
+    },
+    "retailer": "PJL Photography",
+    "offerUrl": "https://pjlphoto.com/products/candido-200-studio-colour-film?variant=59682086781302",
+    "price": 14.95
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-28:new-film:candido-400-classic-colour-film",
+  "type": "shop-update",
+  "kind": "new-film",
+  "date": "2026-12-28",
+  "firstSeenAt": "2026-12-28T17:58:03.776Z",
+  "source": {
+   "kind": "retailer",
+   "name": "PJL Photography"
+  },
+  "title": "New to Filmproof: Candido 400 Classic colour film",
+  "summary": null,
+  "film": {
+   "key": "candido-classic-135-400",
+   "slug": "candido-400-classic-colour-film",
+   "display": "Candido 400 Classic colour film",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "new",
+    "film": {
+     "key": "candido-classic-135-400",
+     "slug": "candido-400-classic-colour-film",
+     "display": "Candido 400 Classic colour film",
+     "format": "135"
+    },
+    "retailer": "PJL Photography",
+    "offerUrl": "https://pjlphoto.com/products/candido-400-classic-colour-film?variant=59682145730934",
+    "price": 14.95
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-28:new-film:candido-50-pure-colour-film",
+  "type": "shop-update",
+  "kind": "new-film",
+  "date": "2026-12-28",
+  "firstSeenAt": "2026-12-28T17:58:03.776Z",
+  "source": {
+   "kind": "retailer",
+   "name": "PJL Photography"
+  },
+  "title": "New to Filmproof: Candido 50 Pure colour film",
+  "summary": null,
+  "film": {
+   "key": "candido-pure-135-50",
+   "slug": "candido-50-pure-colour-film",
+   "display": "Candido 50 Pure colour film",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "new",
+    "film": {
+     "key": "candido-pure-135-50",
+     "slug": "candido-50-pure-colour-film",
+     "display": "Candido 50 Pure colour film",
+     "format": "135"
+    },
+    "retailer": "PJL Photography",
+    "offerUrl": "https://pjlphoto.com/products/candido-50-pure-colour-film?variant=59658278404470",
+    "price": 14.95
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-28:new-film:candido-800-reserve-colour-film",
+  "type": "shop-update",
+  "kind": "new-film",
+  "date": "2026-12-28",
+  "firstSeenAt": "2026-12-28T17:58:03.776Z",
+  "source": {
+   "kind": "retailer",
+   "name": "PJL Photography"
+  },
+  "title": "New to Filmproof: Candido 800 Reserve colour film",
+  "summary": null,
+  "film": {
+   "key": "candido-reserve-135-800",
+   "slug": "candido-800-reserve-colour-film",
+   "display": "Candido 800 Reserve colour film",
+   "format": "135"
+  },
+  "children": [
+   {
+    "change": "new",
+    "film": {
+     "key": "candido-reserve-135-800",
+     "slug": "candido-800-reserve-colour-film",
+     "display": "Candido 800 Reserve colour film",
+     "format": "135"
+    },
+    "retailer": "PJL Photography",
+    "offerUrl": "https://pjlphoto.com/products/candido-800-reserve-colour-film?variant=59682216182134",
+    "price": 15.95
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-28:rollup:analogue-wonderland",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-28",
+  "firstSeenAt": "2026-12-28T17:58:03.776Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Analogue Wonderland: 6 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "cinestill-120-800",
+     "slug": "cinestill-800t-120-film",
+     "display": "CineStill 800T, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/cinestill-800t-tungsten-film-120-colour-iso-800?variant=7640814157884",
+    "price": 19.95,
+    "outDays": 33
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "harman-iiphoenix-135-200",
+     "slug": "harman-phoenix-ii-200-35mm-film",
+     "display": "Harman Phoenix II 200, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/harman-phoenix-2-35mm-film?variant=52073227616531",
+    "price": 12.95,
+    "outDays": 11
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "ilford-fp4plus-135-125",
+     "slug": "ilford-fp4-plus-35mm-film",
+     "display": "Ilford FP4 Plus, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/ilford-fp4-plus-35mm-film?variant=44416300744979",
+    "price": 11.49,
+    "outDays": 13
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "ilford-xp2-135-400",
+     "slug": "ilford-xp2-35mm-film",
+     "display": "Ilford XP2, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/ilford-xp2-film-35mm-b-w-iso-400?variant=52574331601171",
+    "price": 9.95,
+    "outDays": 11
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kentmere-135-200",
+     "slug": "kentmere-pan-200-35mm-film",
+     "display": "Kentmere Pan 200, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/kentmere-200-35mm-film?variant=51583547408659",
+    "price": 6.95,
+    "outDays": 14
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-trix-120-400",
+     "slug": "kodak-eastman-tri-x-400-120-film",
+     "display": "Kodak TRI-X 400, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/kodak-tri-x-120-film?variant=29054500667452",
+    "price": 11,
+    "outDays": 20
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-28:rollup:bass-and-bligh",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-28",
+  "firstSeenAt": "2026-12-28T17:58:03.776Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Bass & Bligh"
+  },
+  "title": "Bass & Bligh: 3 newly listed, 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "new",
+    "film": {
+     "key": "kodak-ektacolor-135-400",
+     "slug": "kodak-eastman-ektacolor-pro-400-35mm-film",
+     "display": "Kodak EKTACOLOR PRO 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Bass & Bligh",
+    "offerUrl": "https://bassandbligh.com/products/kodak-eastman-ektacolour-pro-400-35mm-colour-film-36-exp?variant=57856681705847",
+    "price": 20
+   },
+   {
+    "change": "new",
+    "film": {
+     "key": "kodak-kodacolor-135-100",
+     "slug": "kodak-eastman-kodacolor-100-35mm-film",
+     "display": "Kodak KODACOLOR 100, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Bass & Bligh",
+    "offerUrl": "https://bassandbligh.com/products/kodak-eastman-kodacolor-100-35mm-colour-film-36-exp?variant=57856603423095",
+    "price": 11
+   },
+   {
+    "change": "new",
+    "film": {
+     "key": "kodak-portra-120-400",
+     "slug": "kodak-portra-400-120-film",
+     "display": "Kodak Portra 400, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Bass & Bligh",
+    "offerUrl": "https://bassandbligh.com/products/kodak-portra-pro-400-120-colour-film-5-pack?variant=57856922976631"
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-portra-135-400",
+     "slug": "kodak-portra-400-35mm-film",
+     "display": "Kodak Portra 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Bass & Bligh",
+    "offerUrl": "https://bassandbligh.com/products/kodak-professional-portra-400-36-exposures?variant=40101565104151",
+    "price": 20,
+    "outDays": 22
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-28:rollup:classic-photo-supplies",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-28",
+  "firstSeenAt": "2026-12-28T17:58:03.776Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Classic Photo Supplies: 1 newly listed, 2 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "new",
+    "film": {
+     "key": "kodak-ektapan-135-100",
+     "slug": "kodak-eastman-ektapan-100-35mm-film",
+     "display": "Kodak EKTAPAN 100, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/kodak-ektapan-100-film-b-w-36-exposure-film?variant=59039112233300",
+    "price": 11.95
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-ektapan-135-400",
+     "slug": "kodak-eastman-ektapan-400-35mm-film",
+     "display": "Kodak EKTAPAN 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/kodak-ektapan-400-black-white-36-exp-film?variant=57352264745300",
+    "price": 11.95,
+    "outDays": 10
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "lomography-120-400",
+     "slug": "lomography-colour-negative-400-120-film",
+     "display": "Lomography Colour Negative 400, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/lomography-color-negative-400-120-film?variant=55604126384468",
+    "price": 14.9,
+    "outDays": 11
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-28:rollup:parallax-photographic",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-28",
+  "firstSeenAt": "2026-12-28T17:58:03.776Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Parallax Photographic"
+  },
+  "title": "Parallax Photographic: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "kentmere-135-400",
+     "slug": "kentmere-pan-400-35mm-film",
+     "display": "Kentmere Pan 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Parallax Photographic",
+    "offerUrl": "https://parallaxphotographic.coop/shop/kentmere-400-35mm-film-36-exposures/",
+    "price": 6.85,
+    "outDays": 16
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-18:rollup:analogue-wonderland",
   "type": "shop-update",
   "kind": "rollup",
