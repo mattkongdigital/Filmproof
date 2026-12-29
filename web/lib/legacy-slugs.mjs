@@ -194,4 +194,8 @@ export const LEGACY_FILM_SLUGS = {
   'ilford-delta-100-professional-35mm-black-and-white-analogue-film': 'ilford-delta-100-35mm-film',
   'ilford-delta-400-professional-35mm-black-and-white-analogue-film': 'ilford-delta-400-35mm-film',
   'ilford-fp4-plus-120-black-and-white-analogue-film': 'ilford-fp4-plus-120-film',
+  // Classic Photo Supplies repeats the brand after the film's name ("Same Same
+  // But Different Mr Negative 400"), and the second "Mr" forked both.
+  'same-same-but-different-mr-negative-400-iso-35mm-colour-film': 'mr-negative-same-same-but-different-400-35mm-film',
+  'secret-sauce-mr-negative-35mm-colour-film': 'mr-negative-secret-sauce-100-35mm-film',
 };
