@@ -1,5 +1,61 @@
 [
  {
+  "id": "shop-update:2026-12-29:rollup:cameras-by-max",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-29",
+  "firstSeenAt": "2026-12-29T09:40:46.219Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Cameras By Max"
+  },
+  "title": "Cameras By Max: 1 lower price",
+  "summary": null,
+  "children": [
+   {
+    "change": "price-drop",
+    "film": {
+     "key": "kodak-kodacolor-135-200",
+     "slug": "kodak-eastman-kodacolor-200-35mm-film",
+     "display": "Kodak KODACOLOR 200, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Cameras By Max",
+    "offerUrl": "https://camerasbymax.co.uk/products/kodak-kodacolor-200-36-exposure-film?variant=48235304452332",
+    "price": 8.95,
+    "was": 9.25
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-29:rollup:classic-photo-supplies",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-29",
+  "firstSeenAt": "2026-12-29T09:40:46.219Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Classic Photo Supplies: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "kodak-gold-120-200",
+     "slug": "kodak-eastman-gold-200-120-film",
+     "display": "Kodak GOLD 200, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/kodak-gold-200-120-film-5-pack?variant=57380865016148",
+    "price": 7.99,
+    "outDays": 1
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-28:new-film:candido-200-studio-colour-film",
   "type": "shop-update",
   "kind": "new-film",
