@@ -37,7 +37,7 @@
    "kind": "retailer",
    "name": "Classic Photo Supplies"
   },
-  "title": "Classic Photo Supplies: 1 back in stock",
+  "title": "Classic Photo Supplies: 1 newly listed, 1 back in stock",
   "summary": null,
   "children": [
    {
@@ -52,6 +52,18 @@
     "offerUrl": "https://classicphotosupplies.co.uk/products/kodak-gold-200-120-film-5-pack?variant=57380865016148",
     "price": 7.99,
     "outDays": 1
+   },
+   {
+    "change": "new",
+    "film": {
+     "key": "mrnegative-saucesecret-135-100",
+     "slug": "mr-negative-secret-sauce-100-35mm-film",
+     "display": "Mr Negative 'Secret Sauce' 100, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/secret-sauce-mr-negative-35mm-36-exposure-colour-film?variant=56319496847700",
+    "price": 16.99
    }
   ]
  },
