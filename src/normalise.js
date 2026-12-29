@@ -380,11 +380,18 @@ export function parseFilmTitle(raw, typeHint = '', extraIso = null, tags = '') {
   // brand — and drop everything up to & including it (vendor/shop-name noise
   // like "Kodak Alaris" or "Take It Easy Lab" sits before the real film name).
   let brand = null, brandMatch = null;
-  for (const [re, slug] of BRAND_PATTERNS) { const m = text.match(re); if (m) { brand = slug; brandMatch = m[0]; break; } }
+  let brandRe = null;
+  for (const [re, slug] of BRAND_PATTERNS) { const m = text.match(re); if (m) { brand = slug; brandMatch = m[0]; brandRe = re; break; } }
   let lineText = text;
   if (brandMatch) {
     const idx = text.indexOf(brandMatch);
     lineText = text.slice(idx + brandMatch.length);
+    // A brand named again after the film's name is the same brand, not part
+    // of the name. Classic Photo Supplies writes "Mr Negative Same Same But
+    // Different Mr Negative 400", whose second "Mr" (Negative is in NOISE)
+    // forked it from Analogue Wonderland's page, and Secret Sauce the same.
+    const again = new RegExp(brandRe.source, 'g');
+    lineText = lineText.replace(again, ' ');
   }
 
   // Expired stock is a different product from fresh — different price, different
