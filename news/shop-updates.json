@@ -1,5 +1,74 @@
 [
  {
+  "id": "shop-update:2026-12-31:rollup:classic-photo-supplies",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-31",
+  "firstSeenAt": "2026-12-31T00:18:40.841Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Classic Photo Supplies: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "cinestill-120-400",
+     "slug": "cinestill-400d-120-film",
+     "display": "CineStill 400D, 120 Film",
+     "format": "120"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/cinestill-film-400d-120?variant=51515786690900",
+    "price": 15.95,
+    "outDays": 13
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2026-12-31:rollup:negative-space",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2026-12-31",
+  "firstSeenAt": "2026-12-31T00:18:40.841Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Negative Space"
+  },
+  "title": "Negative Space: 2 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "candido-135-400",
+     "slug": "candido-400-35mm-film",
+     "display": "Candido 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Negative Space",
+    "offerUrl": "https://negativespacefilm.co.uk/products/candido-400-35mm-colour-film-36-exposures?variant=52531345064283",
+    "price": 13.5,
+    "outDays": 36
+   },
+   {
+    "change": "restock",
+    "film": {
+     "key": "fujifilm-135-400",
+     "slug": "fujifilm-400-35mm-film",
+     "display": "Fujifilm 400, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Negative Space",
+    "offerUrl": "https://negativespacefilm.co.uk/products/fujifilm-400-colour-film-35mm?variant=51975643464027",
+    "price": 11.5,
+    "outDays": 36
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-30:back-everywhere:mr-negative-same-same-but-different-400-35mm-film",
   "type": "shop-update",
   "kind": "back-everywhere",
