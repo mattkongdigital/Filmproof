@@ -1,5 +1,33 @@
 [
   {
+    "id": "industry-news:2026-w53",
+    "type": "industry-news",
+    "kind": "roundup",
+    "date": "2027-01-01",
+    "firstSeenAt": "2027-01-01T08:25:24.341Z",
+    "source": {
+      "kind": "publication",
+      "name": "Filmproof"
+    },
+    "title": "The week in film photography",
+    "summary": "A quiet holiday week, with one new photobook made on sheet film.",
+    "children": [
+      {
+        "headline": "Mark Power ends his 14 year sheet film survey of America with a fifth book",
+        "summary": "Good Morning, America (Volume V) closes the Magnum photographer’s project across all 50 states, begun in 2012. GOST Books publishes it at £75, with British copies arriving in January and American ones in February; pre-orders are open.",
+        "category": "community",
+        "published": "2026-12-28",
+        "links": [
+          {
+            "name": "Digital Camera World",
+            "url": "https://www.digitalcameraworld.com/photography/books/he-spent-14-years-looking-for-the-america-he-saw-on-tv-with-his-sheet-film-camera-his-photos-show-what-he-found-instead"
+          }
+        ]
+      }
+    ],
+    "publish": false
+  },
+  {
     "id": "industry-news:2026-w49",
     "type": "industry-news",
     "kind": "roundup",
