@@ -1,5 +1,74 @@
 [
  {
+  "id": "shop-update:2027-01-01:rollup:analogue-wonderland",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2027-01-01",
+  "firstSeenAt": "2027-01-01T09:40:49.688Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Analogue Wonderland"
+  },
+  "title": "Analogue Wonderland: 2 lower prices",
+  "summary": null,
+  "children": [
+   {
+    "change": "price-drop",
+    "film": {
+     "key": "kodak-ektacolors8x10-sheet-400",
+     "slug": "kodak-eastman-ektacolor-pro-400-large-format-film-8x10",
+     "display": "Kodak EKTACOLOR PRO 400, Large Format Film 8x10",
+     "format": "sheet"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/ekc-kodak-ektacolor-pro-400-large-format-film?variant=54604578750739",
+    "price": 369.95,
+    "was": 405.95
+   },
+   {
+    "change": "price-drop",
+    "film": {
+     "key": "kodak-s4x5trix-sheet-320",
+     "slug": "kodak-eastman-tri-x-320-large-format-film-4x5",
+     "display": "Kodak TRI-X 320, Large Format Film 4x5",
+     "format": "sheet"
+    },
+    "retailer": "Analogue Wonderland",
+    "offerUrl": "https://analoguewonderland.co.uk/products/ekc-kodak-tri-x-320-large-format-film?variant=54597792432403",
+    "price": 48.95,
+    "was": 52.95
+   }
+  ]
+ },
+ {
+  "id": "shop-update:2027-01-01:rollup:classic-photo-supplies",
+  "type": "shop-update",
+  "kind": "rollup",
+  "date": "2027-01-01",
+  "firstSeenAt": "2027-01-01T09:40:49.688Z",
+  "source": {
+   "kind": "retailer",
+   "name": "Classic Photo Supplies"
+  },
+  "title": "Classic Photo Supplies: 1 back in stock",
+  "summary": null,
+  "children": [
+   {
+    "change": "restock",
+    "film": {
+     "key": "cinemot-pessoa-135-400",
+     "slug": "cinemot-pessoa-400d-35mm-film",
+     "display": "Cinemot Pessoa 400D, 35mm Film",
+     "format": "135"
+    },
+    "retailer": "Classic Photo Supplies",
+    "offerUrl": "https://classicphotosupplies.co.uk/products/cinemot-pessoa-400d-black-white-film-36-exposure?variant=52475592540500",
+    "price": 9.95,
+    "outDays": 1
+   }
+  ]
+ },
+ {
   "id": "shop-update:2026-12-31:rollup:classic-photo-supplies",
   "type": "shop-update",
   "kind": "rollup",
